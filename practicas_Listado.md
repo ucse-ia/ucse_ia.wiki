@@ -4,21 +4,21 @@ Problemas de búsqueda.
   -------------------------------------------------------
   Problema
 
-  [Llenado de jarros](search/LlenadoJarros)
+  [Llenado de jarros](practivas_search_LlenadoJarros)
 
-  [Robot pallets](search/RobotPallets)
+  [Robot pallets](practicas_search_RobotPallets)
 
-  [Búsqueda Dota](search/BusquedaDota)
+  [Búsqueda Dota](practicas_search_BusquedaDota)
 
-  [Caballo y Pintura](search/CaballoPintura)
+  [Caballo y Pintura](practicas_search_CaballoPintura)
 
-  [Problema del Puenta](search/ProblemaPuente)
+  [Problema del Puenta](practicas_search_ProblemaPuente)
 
-  [Ratabots](search/Ratabots)
+  [Ratabots](practicas_search_Ratabots)
 
-  [Salir del Laberinto](search/SalirLaberinto)
+  [Salir del Laberinto](practicas_search_SalirLaberinto)
 
-  [Busqueda Amagon](search/BusquedaAmagon)
+  [Busqueda Amagon](practicas_search_BusquedaAmagon)
   -------------------------------------------------------
 
 CSP.
@@ -27,13 +27,13 @@ CSP.
   -------------------------------------------------------
   Problema
 
-  [Crucigramas](csp/Crucigramas)
+  [Crucigramas](practicas_csp_Crucigramas)
 
-  [Cuadrado Magico](csp/CuadradoMagico)
+  [Cuadrado Magico](practicas_csp_CuadradoMagico)
 
-  [Mejorar Milenium Falcon](csp/MejoraFalcon)
+  [Mejorar Milenium Falcon](practicas_csp_MejoraFalcon)
 
-  [CSP Amagon](csp/CspAmagon)
+  [CSP Amagon](practicas_csp_CspAmagon)
 
-  [CSP Pallets](csp/CspPallets)
+  [CSP Pallets](practicas_csp_CspPallets)
   -------------------------------------------------------
