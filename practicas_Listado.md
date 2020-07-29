@@ -4,7 +4,7 @@ Problemas de búsqueda.
   -------------------------------------------------------
   Problema
 
-  [Llenado de jarros](practivas_search_LlenadoJarros)
+  [Llenado de jarros](practicas_search_LlenadoJarros)
 
   [Robot pallets](practicas_search_RobotPallets)
 
