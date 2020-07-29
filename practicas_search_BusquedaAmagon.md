@@ -8,6 +8,7 @@ Lo que se desea determinar, dada un lista de cajas a guardar, es los movimientos
 
 Plantee el problema como un problema de búsqueda tradicional informada, definiendo (programando en python y agregando comentarios explicativos): estado inicial, funciones actions, result, cost, is_goal y heuristic. La heurística puede ser poco precisa, pero debe ser admisible. 
 
-![Alt text](https://bytebucket.org/ucsedaria/ia-catedra/wiki/practicas/amagon.png)
+[[practicas_amagon.png]]
 
-[Solución completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/practicas/amagon_busqueda.py)
+
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/amagon_busqueda.py)
