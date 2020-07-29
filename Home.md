@@ -15,18 +15,6 @@ Ejercicios de práctica: [Practicas](practicas_Listado)
 
 Ejercicios sobre la materia: [Listado ejercicios](https://goo.gl/Icfoqp)
 
-Curso 2019
-==========
-
-Entregas: [Entregas 2019](2019_Entregas)
-
-Curso 2017
-==========
-
-Clases y temas: [Clases 2017](2017_Clases)
-
-Entregas: [Entregas 2017](2017_Entregas)
-
 Años anteriores.
 ================
 
@@ -37,3 +25,7 @@ Años anteriores.
 [2015](2015_Curso2015)
 
 [2016](2016_Curso2016)
+
+[2017](Curso2017)
+
+[2019](Curso2019)
