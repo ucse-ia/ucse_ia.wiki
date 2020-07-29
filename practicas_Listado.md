@@ -1,9 +1,6 @@
 Problemas de búsqueda.
 ======================
 
-  -------------------------------------------------------
-  Problema
-
   [Llenado de jarros](practicas_search_LlenadoJarros)
 
   [Robot pallets](practicas_search_RobotPallets)
@@ -20,13 +17,9 @@ Problemas de búsqueda.
 
   [Busqueda Amagon](practicas_search_BusquedaAmagon)
 
-  -------------------------------------------------------
 
 CSP.
 ====
-
-  -------------------------------------------------------
-  Problema
 
   [Crucigramas](practicas_csp_Crucigramas)
 
@@ -37,4 +30,3 @@ CSP.
   [CSP Amagon](practicas_csp_CspAmagon)
 
   [CSP Pallets](practicas_csp_CspPallets)
-  -------------------------------------------------------
