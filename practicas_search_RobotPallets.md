@@ -30,7 +30,7 @@ c.  Teniendo en cuenta el diagrama de almacén, y como orden "entregar
     los pallets 8, 3 y 9", resuelva mediante búsqueda A\* considerando
     la heurística planteada en b (solo las primeras 5 iteraciones).
 
-![image](pallets.jpg)
+[[pallets.jpg]]
 
-[Solución
-completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/practicas/robot_pallets.py)
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/robot_pallets.py)
+

@@ -1,4 +1,4 @@
-Leer [éste enunciado](https://bitbucket.org/ucsedaria/ia-catedra/wiki/practicas/search/RobotPallets) para mas contexto.
+Leer [éste enunciado](practicas_search_RobotPallets) para mas contexto.
 
 La empresa que necesita la lógica del autoelevador también necesita encontrar, dada una lista de pallets, en cuál de sus 3 depósitos colocar cada uno, teniendo en cuenta lo siguiente:
 
@@ -12,6 +12,6 @@ La empresa que necesita la lógica del autoelevador también necesita encontrar,
 
 Plantee el problema como un problema de satisfacción de restricciones, definiendo (programando en python y agregando comentarios explicativos) variables, dominios y restricciones (incluyendo variables involucradas y funciones que chequean las restricciones).
 
-![Alt text](https://bytebucket.org/ucsedaria/ia-catedra/wiki/practicas/search/pallets.jpg)
+[[search_pallets.jpg]]
 
-[Solución completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/practicas/pallets_csp.py)
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/pallets_csp.py)

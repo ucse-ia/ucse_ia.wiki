@@ -37,5 +37,5 @@ En este estado, el héroe está junto al héroe enemigo. En esta situación
 puede moverse en dos direcciones o atacar a He. Si ataca, en el estado
 resultante el héroe enemigo estaría muerto.
 
-[Solución
-completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/practicas/busqueda_Dota.py)
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/busqueda_Dota.py)
+

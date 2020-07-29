@@ -42,5 +42,4 @@ con algunas limitaciones:
 Plantee formalmente como problema de satisfacción de restricciones, con
 código y comentarios explicativos.
 
-[Solución
-completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/2018/naves.py)
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/2018/naves.py)

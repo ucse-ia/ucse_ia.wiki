@@ -12,5 +12,4 @@ puente, así que cada vez que crucen dos personas, alguien tiene que
 volver a cruzar hacia atrás con la linterna a buscar a los compañeros
 que faltan, y así hasta que hayan cruzado todos.
 
-[Solución
-completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/practicas/problema_puente.py)
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/problema_puente.py)

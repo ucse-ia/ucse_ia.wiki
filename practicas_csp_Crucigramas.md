@@ -13,7 +13,7 @@ variables, dominio de cada variable, y restricciones (cada restricción
 incluye la lista de variables relacionadas, y la función en python que
 chequea la restricción).
 
-![image](crucigrama.jpg)
+[[practicas_crucigramas.jpg]]
 
-[Solución
-completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/practicas/crucigramas.py)
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/crucigramas.py)
+

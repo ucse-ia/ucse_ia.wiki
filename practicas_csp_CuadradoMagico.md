@@ -15,7 +15,6 @@ variables, dominio de cada variable, y restricciones (cada restricción
 incluye la lista de variables relacionadas, y la función en python que
 chequea la restricción).
 
-![image](cuadrado_magico.jpg)
+[[practicas_cuadrado_magico.jpg]]
 
-[Solución
-completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/practicas/cuadrado_magico.py)
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/cuadrado_magico.py)

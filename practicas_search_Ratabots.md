@@ -11,5 +11,4 @@ es el que se ve en la figura.
 
 Resolver.
 
-[Solución
-completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/practicas/ratabots.py)
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/ratabots.py)

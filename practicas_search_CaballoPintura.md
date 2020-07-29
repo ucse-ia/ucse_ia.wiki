@@ -24,5 +24,4 @@ blanco) y lo pinta de color rojo. - Inicialmente, el robot se encuentra
 sobre el cuadrado de la esquina superior izquierda, que ya está pintado
 de rojo.
 
-[Solución
-Completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/practicas/caballo_pintura.py)
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/caballo_pintura.py)

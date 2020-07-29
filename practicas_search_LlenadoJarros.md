@@ -25,5 +25,4 @@ Teniendo en cuenta el caso donde son 4 jarros:
 c.  Resuelva mediante búsqueda A\* considerando la heurística planteada
     en b.
 
-[Solución
-completa](https://bitbucket.org/ucsedaria/ia-catedra/src/default/practicas/llenado_jarros.py)
+[Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/llenado_jarros.py)

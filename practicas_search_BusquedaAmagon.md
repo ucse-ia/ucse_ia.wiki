@@ -10,5 +10,4 @@ Plantee el problema como un problema de búsqueda tradicional informada, definie
 
 [[practicas_amagon.png]]
 
-
 [Solución completa](https://github.com/ucse-ia/ucse_ia/blob/master/practicas/amagon_busqueda.py)

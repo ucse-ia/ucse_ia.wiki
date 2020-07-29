@@ -19,6 +19,7 @@ Problemas de búsqueda.
   [Salir del Laberinto](practicas_search_SalirLaberinto)
 
   [Busqueda Amagon](practicas_search_BusquedaAmagon)
+
   -------------------------------------------------------
 
 CSP.
