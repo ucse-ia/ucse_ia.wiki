@@ -11,8 +11,7 @@ Instalación de las cosas necesarias para la práctica:
 
 Ejercicios de práctica: [Practicas](practicas/Listado)
 
-Última versión de las presentaciones: [Listado de
-presentaciones](ultimas_presentaciones/Listado)
+Última versión de las presentaciones: [Listado de presentaciones](listado_presentaciones)
 
 Ejercicios sobre la materia: [Listado ejercicios](https://goo.gl/Icfoqp)
 
