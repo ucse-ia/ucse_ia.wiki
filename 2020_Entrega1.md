@@ -72,7 +72,7 @@ itinerario = planear_camiones(
     # id, ciudad de origen, y ciudad de destino
     ('p1', 'rafaela', 'angelica'),
     ('p2', 'rafaela', 'santa_fe'),
-    ('p3', 'santa_fe', 'sunchales'),
+    ('p3', 'esperanza', 'susana'),
     ('p4', 'recreo', 'san_vicente'),
   ],
 )
@@ -95,7 +95,7 @@ print(itinerario)
         ('rafaela', 0.7, ('p3', )),
 
         # viaje 3: ir de rafaela a susana llevando p3
-        ('sunchales', 0.1, ('p3', )),
+        ('susana', 0.1, ('p3', )),
 
         # viaje 4: volver a rafaela sin traer nada (por lo que p3 queda en 
         # susana, entregado)
