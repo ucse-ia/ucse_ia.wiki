@@ -139,9 +139,13 @@ Ejercicios:
 Formato de entrega:
 ===================
 
+Se debe informar por mail al grupo de la materia: el número de grupo, los 
+integrantes del mismo, y la url del repositorio git donde realizarán la 
+entrega.
+
 La resolución del ejercicio debe realizarse en un archivo llamado
 `entrega1.py`, que debe ser subido a la raíz del repositorio
-git/mercurial del grupo.
+git del grupo.
 
 El módulo debe tener una función llamada `planear_camiones`, que reciba los
 parámetros mostrados anteriormente, y devuelva el resultado esperado en el 
