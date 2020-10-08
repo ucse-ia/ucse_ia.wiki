@@ -35,7 +35,7 @@ aproximación con las siguientes simplificaciones:
 - Se asume que los camiones tienen capacidad infinita de carga.
 - Solo se considerará un subconjunto de ciudades de la región central de la 
   provincia de Santa Fe, con los ids: rafaela, sunchales, lehman, susana, 
-  sc_de_saguier, esperanza, recreo, santa_fe, santo_tome y angelica (todos 
+  sc_de_saguier, esperanza, recreo, santa_fe, san_vicente y angelica (todos 
   en minúsculas, sin espacios, y sin acentos).
 - El consumo de combustible es de 1 litro cada 100km recorridos.
 
@@ -70,7 +70,7 @@ itinerario = planear_camiones(
     ('p1', 'rafaela', 'angelica'),
     ('p2', 'rafaela', 'santa_fe'),
     ('p3', 'santa_fe', 'sunchales'),
-    ('p4', 'recreo', 'santo_tome'),
+    ('p4', 'recreo', 'san_vicente'),
   ],
 )
 ```
