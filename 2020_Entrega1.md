@@ -122,6 +122,12 @@ fue dejado en la de origen. Y se asume que si un nuevo paquete se
 comienza a transportar, entonces es porque tuvo que ser juntado en la ciudad 
 de origen.
 
+En la solución devuelta se debe garantizar que:
+
+- Todos los paquetes queden en su ciudad de destino.
+- Todos los camiones terminen en alguna sede de la empresa (rafaela o 
+  santa_fe, no hace falta que coincida con la ciudad de inicio del camión)
+
 
 Ejercicios:
 ===========
