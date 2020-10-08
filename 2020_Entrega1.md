@@ -39,7 +39,7 @@ aproximación con las siguientes simplificaciones:
   angelica y sauce_viejo (todos en minúsculas, sin espacios, y sin acentos).
 - Solo consideraremos que se puede ir de una ciudad a otra si están conectadas
   en el mapa adjunto, y las distancias que utilizaremos son las que figuran 
-  en el mismo.
+  en el mismo (en kms).
 - El consumo de combustible es de 1 litro cada 100km recorridos.
 
 
