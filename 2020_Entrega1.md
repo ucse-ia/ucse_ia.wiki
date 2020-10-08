@@ -87,19 +87,19 @@ print(itinerario)
 
 {
     'c1': [     # este camión partía de rafaela
-        # viaje 1: ir de rafaela a santa fe llevando p1 y p2
-        ('santa_fe', 1, ('p1', 'p2')),
+        # viaje 1: ir de rafaela a esperanza llevando p1 y p2
+        ('esperanza', 0.7, ('p1', 'p2')),
 
-        # viaje 2: ir de santa fe a rafaela llevando p3 (por lo que p1 y p2 
-        # quedan en santa fe)
-        ('rafaela', 1, ('p3', )),
+        # viaje 2: volver de esperanza a rafaela llevando p3 (por lo que p1 y 
+        # p2 quedan en esperanza)
+        ('rafaela', 0.7, ('p3', )),
 
-        # viaje 3: ir de rafaela a sunchales llevando p3
-        ('sunchales', 0.4, ('p3', )),
+        # viaje 3: ir de rafaela a susana llevando p3
+        ('sunchales', 0.1, ('p3', )),
 
         # viaje 4: volver a rafaela sin traer nada (por lo que p3 queda en 
-        # sunchales, entregado)
-        ('rafaela', 0.4, ()),
+        # susana, entregado)
+        ('rafaela', 0.1, ()),
     ],
     'c2': [],  # este camión partía de rafaela, y no realizó ningún viaje
     'c3': [], # este camión partía de santa fe, y no realizó ningún viaje tampoco
@@ -114,7 +114,7 @@ Cada viaje a su vez, es una tupla con 3 datos:
 - La ciudad de destino (su origen se asume como la ciudad anterior, o la de 
   origen del camión en el caso del primer viaje).
 - Los litros de combustible que ese viaje en particular va a consumir (por 
-  ejemplo, 0.4 litros para viajar de Rafaela a Sunchales).
+  ejemplo, 0.1 litros para viajar de Rafaela a Susana).
 - Una tupla de los paquetes que van a viajar en el camión durante ese viaje 
   en particular.
 
