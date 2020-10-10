@@ -197,6 +197,17 @@ bien. En los casos de error más comunes, los tests pueden explicarles lo
 que están haciendo mal. En casos más raros, no tanto. **Recuerden que
 pueden preguntar en el grupo todo lo que necesiten!**
 
+El resultado de una corrida exitosa de tests se ve así:
+
+![image](https://i.imgur.com/XQCUTX9.png)
+
+Mientras que el resultado cuando hay errores o advertencias 
+(recuerden mirar ambas cosas!) se ve así:
+
+![image](https://i.imgur.com/YtZdnXc.png)
+
+Como pueden ver, es super útil para entender qué pueden estar haciendo mal.
+
 Notas útiles:
 
 -   Los viewers son útiles para probar y visualizar cosas, encontrar
