@@ -34,7 +34,7 @@ aproximación con las siguientes simplificaciones:
   de cada ciudad.
 - Se asume que los camiones tienen capacidad infinita de carga.
 - Solo se considerará un subconjunto de ciudades de la región central de la 
-  provincia de Santa Fe, con los ids: rafaela, sunchales, lehman, susana, 
+  provincia de Santa Fe, con los ids: rafaela, sunchales, lehmann, susana, 
   sc_de_saguier, esperanza, recreo, santa_fe, san_vicente, santo_tome, 
   angelica y sauce_viejo (todos en minúsculas, sin espacios, y sin acentos).
 - Solo consideraremos que se puede ir de una ciudad a otra si están conectadas
