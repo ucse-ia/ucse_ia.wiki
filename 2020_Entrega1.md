@@ -158,7 +158,7 @@ La resolución del ejercicio debe realizarse en un archivo llamado
 `entrega1.py`, que debe ser subido a la raíz del repositorio
 git del grupo.
 
-El módulo debe tener una función llamada `planear_camiones`, que reciba los
+El módulo debe tener una función llamada `planear_camiones` que reciba los
 parámetros mostrados anteriormente, y devuelva el resultado esperado en el 
 formato explicado anteriormente.
 
@@ -166,17 +166,34 @@ formato explicado anteriormente.
 **exactamente** como se explican en este enunciado. Cualquier falla por no
 respetar la interfaz definida, se considera no entregado.
 
-Si quieren probar que lo están haciendo de manera correcta, pueden
-descargar el script llamado `probar_entrega1.py` del repositorio de la
-materia (directorio `2020`), y luego de posicionarlo en **el mismo**
-directorio que su entrega, ejecutarlo de esta forma:
+Desde la materia desarrollamos un conjunto de unit tests que les validan
+muchísimo del funcionamiento de la entrega. La entrega debería pasar 
+todos los tests antes de ser presentada, ya que una entrega que no pasa 
+los tests se considera no resuelta. 
 
-``` {.sourceCode .bash}
-python3 probar_entrega1.py
+Estos tests son también muy muy MUY útiles durante el desarrollo, por lo que 
+les recomendamos que los ejecuten cada vez que quieran probar cosas, y 
+que si tienen problemas nos envíen siempre el resultado de correrlos.
+
+Para correr los tests, deben bajar el archivo `tests_entrega1.py` del 
+directorio `2020` en el repo de la cátedra, y ubicarlo en la raiz del 
+repositorio del grupo. Una vez allí, instalen las dependencias necesarias 
+para correrlo dentor de un virtualenv:
+
+```bash
+pip install pytest pytest-dependency
+```
+
+([info sobre cómo usar virtualenvs](http://blog.fisadev.com/posts/virtualenvs-simplest-tutorial/))
+
+Y luego pueden correr los tests de esta forma:
+
+```bash
+pytest -v
 ```
 
 Si eso no funciona, pueden estar seguros de que algo no están haciendo
-bien. En los casos de error más comunes, el script puede explicarles lo
+bien. En los casos de error más comunes, los tests pueden explicarles lo
 que están haciendo mal. En casos más raros, no tanto. **Recuerden que
 pueden preguntar en el grupo todo lo que necesiten!**
 
