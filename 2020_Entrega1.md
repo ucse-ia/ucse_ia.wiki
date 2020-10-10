@@ -141,7 +141,7 @@ Ejercicios:
     `is_goal` y `heuristic` (la heurística puede ser poco precisa, pero
     **debe** ser admisible).
 
-2. Implementar la función `planear_camiones` con exáctamente la api detallada
+2. Implementar la función `planear_camiones` con exactamente la api detallada
    en la sección anterior (tanto para los datos esperados de entrada, como 
    para el resultado devuelto).
 
@@ -161,7 +161,7 @@ parámetros mostrados anteriormente, y devuelva el resultado esperado en el
 formato explicado anteriormente.
 
 **Respetar** nombres de archivos, funciones, parámetros y tipos de datos
-**exáctamente** como se explican en este enunciado. Cualquier falla por no
+**exactamente** como se explican en este enunciado. Cualquier falla por no
 respetar la interfaz definida, se considera no entregado.
 
 Si quieren probar que lo están haciendo de manera correcta, pueden
