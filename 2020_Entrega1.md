@@ -84,8 +84,7 @@ paquetes sin entregar):
 
 ```python
 print(itinerario)
-
-{
+[
     # viaje 1: c1 va de rafaela a esperanza llevando p1 y p2
     ('c1', 'esperanza', 0.7, ('p1', 'p2')),
 
@@ -105,7 +104,7 @@ print(itinerario)
     ('rafaela', 0.1, ()),
 
     # (c2 no hizo ningun viaje)
-}
+]
 ```
 
 Como puede verse en el ejemplo, el resultado es una lista de viajes ordenada 
