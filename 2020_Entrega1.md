@@ -96,10 +96,10 @@ print(itinerario)
     # llevar nada
     ('c3', 'recreo', 0.1, ()),
 
-    # viaje 3: c1 va de rafaela a susana llevando p3
+    # viaje 4: c1 va de rafaela a susana llevando p3
     ('c1', 'susana', 0.1, ('p3', )),
 
-    # viaje 4: c1 vuelve a rafaela sin traer nada (por lo que p3 queda en 
+    # viaje 5: c1 vuelve a rafaela sin traer nada (por lo que p3 queda en 
     # susana, entregado)
     ('rafaela', 0.1, ()),
 
