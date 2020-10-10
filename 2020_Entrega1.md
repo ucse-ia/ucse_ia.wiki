@@ -86,33 +86,36 @@ paquetes sin entregar):
 print(itinerario)
 
 {
-    'c1': [     # este camión partía de rafaela
-        # viaje 1: ir de rafaela a esperanza llevando p1 y p2
-        ('esperanza', 0.7, ('p1', 'p2')),
+    # viaje 1: c1 va de rafaela a esperanza llevando p1 y p2
+    ('c1', 'esperanza', 0.7, ('p1', 'p2')),
 
-        # viaje 2: volver de esperanza a rafaela llevando p3 (por lo que p1 y 
-        # p2 quedan en esperanza)
-        ('rafaela', 0.7, ('p3', )),
+    # viaje 2: c1 vuelve de esperanza a rafaela llevando p3 (por lo que p1 y 
+    # p2 quedan en esperanza)
+    ('c1', 'rafaela', 0.7, ('p3', )),
 
-        # viaje 3: ir de rafaela a susana llevando p3
-        ('susana', 0.1, ('p3', )),
+    # viaje 3: c3, otro camion, va de santa fe (ciudad inicial) a recreo sin 
+    # llevar nada
+    ('c3', 'recreo', 0.1, ()),
 
-        # viaje 4: volver a rafaela sin traer nada (por lo que p3 queda en 
-        # susana, entregado)
-        ('rafaela', 0.1, ()),
-    ],
-    'c2': [],  # este camión partía de rafaela, y no realizó ningún viaje
-    'c3': [], # este camión partía de santa fe, y no realizó ningún viaje tampoco
+    # viaje 3: c1 va de rafaela a susana llevando p3
+    ('c1', 'susana', 0.1, ('p3', )),
+
+    # viaje 4: c1 vuelve a rafaela sin traer nada (por lo que p3 queda en 
+    # susana, entregado)
+    ('rafaela', 0.1, ()),
+
+    # (c2 no hizo ningun viaje)
 }
 ```
 
-Como puede verse en el ejemplo, el resultado es un diccionario donde para 
-cada camión, se devuelve una lista de viajes. 
+Como puede verse en el ejemplo, el resultado es una lista de viajes ordenada 
+temporalmente. 
 
-Cada viaje a su vez, es una tupla con 3 datos:
+Cada viaje es una tupla con 4 datos:
 
-- La ciudad de destino (su origen se asume como la ciudad anterior, o la de 
-  origen del camión en el caso del primer viaje).
+- El id del camión que está viajando.
+- La ciudad de destino (su origen se asume como la ciudad anterior en la que 
+  estaba, o la de origen del camión en el caso del primer viaje).
 - Los litros de combustible que ese viaje en particular va a consumir (por 
   ejemplo, 0.1 litros para viajar de Rafaela a Susana).
 - Una tupla de los paquetes que van a viajar en el camión durante ese viaje 
