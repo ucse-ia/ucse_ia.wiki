@@ -201,6 +201,10 @@ El resultado de una corrida exitosa de tests se ve así:
 
 ![image](https://i.imgur.com/XQCUTX9.png)
 
+(ejemplo con pocos tests, pero la cantidad de tests va a ir creciendo a
+ medida que agreguemos casos de ejemplo. Mantengan actualizado el 
+ archivo de tests que tienen bajado!)
+
 Mientras que el resultado cuando hay errores o advertencias 
 (recuerden mirar ambas cosas!) se ve así:
 
