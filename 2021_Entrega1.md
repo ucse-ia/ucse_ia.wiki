@@ -233,12 +233,10 @@ Como pueden ver, es super útil para entender qué pueden estar haciendo mal.
 
 Notas útiles:
 
--   Los viewers son útiles para probar y visualizar cosas, encontrar
-   ​problemas, etc. Pero **recuerden** desactivarlos para la versión
-   ​entregada, de lo contrario cuando la corrección automática trate de
-   ​llamar a los algoritmos, se va a quedar tildada esperando o va a
-   ​demorar demasiado.
--   También **recuerden** que el módulo no debe ejecutar ninguna
-   ​búsqueda al ser importado. Para ello, utilicen el "truco" del
-   ​`if __name__ == '__main__':` que vimos en clases (está en algunos ejemplos
-   ​del repo).
+- Los viewers son útiles para probar y visualizar cosas, encontrar
+  ​problemas, etc. Pero **recuerden** desactivarlos para la versión
+  ​entregada, de lo contrario cuando la corrección automática trate de
+  ​llamar a los algoritmos, se va a quedar tildada esperando o va a
+  ​demorar demasiado.
+- También **recuerden** que el módulo no debe ejecutar ninguna búsqueda 
+  al ser importado, solo cuando se llama a la función.
