@@ -76,6 +76,8 @@ soporte) están en el mismo casillero.
   soporte.
 - El mapa siempre tendrá el mismo tamaño, y la entrada siempre se encontrará en la misma posición 
   (la del dibujo de ejemplo).
+- No es necesario escanear la entrada en el plan a construir, se considera que ya está escaneada porque
+  los robots comienzan en esa posición.
 
 # Objetivo e implementación
 
@@ -93,8 +95,7 @@ Por ejemplo, que se pueda llamar a la función de esta manera:
 plan = planear_escaneo(
   tuneles=[
     # lista de tuplas de coordenadas de todos los casilleros que son túneles, en formato (fila, columna),
-    # usando ​los índices del dibujo. Incluye la entrada.
-   ​(5, 0),
+    # usando ​los índices del dibujo. No incluye la entrada (5, 0), que no es necesario escanear.
    ​(5, 1),
    ​(6, 1),
    ​(6, 2),
