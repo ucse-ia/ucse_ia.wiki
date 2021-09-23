@@ -208,22 +208,22 @@ bien. En los casos de error más comunes, los tests pueden explicarles lo
 que están haciendo mal. En casos más raros, no tanto. **Recuerden que
 pueden preguntar en el grupo todo lo que necesiten!**
 
-El resultado de una corrida exitosa de tests se ve así (con un ejemplo de 
-un TP de otro año, por eso habla de camiones):
+El resultado de una corrida exitosa de tests se ve así:
 
-![image](https://i.imgur.com/XQCUTX9.png)
+![image](https://i.imgur.com/LdPko9m.png)
 
 (ejemplo con pocos tests, pero la cantidad de tests va a ir creciendo a
 ​medida que agreguemos casos de ejemplo. Mantengan actualizado el 
 ​archivo de tests que tienen bajado!)
 
 Mientras que el resultado cuando hay errores o advertencias 
-(recuerden mirar ambas cosas!) se ve así (con un ejemplo de 
-un TP de otro año, por eso habla de camiones):
+(recuerden mirar ambas cosas!) se ve así:
 
-![image](https://i.imgur.com/YtZdnXc.png)
+![image](https://i.imgur.com/hDJiYxY.png)
 
-Como pueden ver, es super útil para entender qué pueden estar haciendo mal.
+Como pueden ver, es super útil para entender qué pueden estar haciendo mal. 
+Miren especialmente el texto en rojo, que les indica bien claro cuál es el problema, y 
+la última linea en rojo, que les dice cuántos tests fallaron en total.
 
 Notas útiles:
 
