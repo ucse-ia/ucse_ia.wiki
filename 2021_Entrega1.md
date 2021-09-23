@@ -122,7 +122,7 @@ El resultado deberá ser una lista de tuplas con la siguiente estructura:
 print(plan)
 [
    ​# tuplas de 3 elementos:
-     ​(id de robot, tipo de acción, destino de la acción)
+   #  ​(id de robot, tipo de acción, destino de la acción)
    ​# donde el tipo de acción puede ser "mover" o "cargar", y el destino de 
    ​# la acción es el casillero al cual moverse (tupla de coordenadas) o 
    ​# el id del robot a cargar
