@@ -59,7 +59,7 @@ mucho tiempo, y extiendan así el alcance de toda la flota de robots.
 Los robots de soporte se mueven a la misma velocidad que los robots escaneadores pero con muchísimo 
 menos consumo energético: 1 minuto por casillero, por solo 10 mAh por movimiento.
 
-Las baterías de los robots de soporte son enormes: 50000 mAh.
+Las baterías de los robots de soporte son enormes: 50000 mAh (10 veces más!).
 
 Y además de moverse, tienen la capacidad de cargarle la batería a los robots escaneadores. La carga 
 es una acción que toma 5 minutos, y que solo puede realizarse si ambos robots (el escaneador y el de
