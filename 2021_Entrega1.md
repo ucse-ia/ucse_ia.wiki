@@ -185,7 +185,7 @@ Estos tests son también muy muy MUY útiles durante el desarrollo, por lo que
 les recomendamos que los ejecuten cada vez que quieran probar cosas, y 
 que si tienen problemas nos envíen siempre el resultado de correrlos.
 
-Para correr los tests, deben bajar el archivo `tests_entrega1.py` del 
+Para correr los tests, deben bajar el archivo `test_entrega1.py` del 
 directorio `2021` en el repo de la cátedra ([este archivo](https://github.com/ucse-ia/ucse_ia/blob/master/2021/test_entrega1.py)) , y ubicarlo en la raiz del 
 repositorio del grupo. Una vez allí, instalen las dependencias necesarias 
 para correrlo dentro de un virtualenv:
