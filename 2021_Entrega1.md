@@ -36,13 +36,10 @@ del robot solo puede controlar su movimiento.
 
 Se mueven a una velocidad de 1 casillero por minuto (solo moviéndose entre casilleros adyacentes).
 
-Su única y gran limitación es el consumo de batería que tiene el proceso de moverse teniendo el scanner
-siempre encendido: estos robots tienen una carga de batería que solo les permite moverse escaneando por unos 25 minutos.
-Cada movimiento con escaneo les consume 200 mAh de batería, y la carga máxima de las mismas es 5000 mAh.
-
-En un futuro se planea fabricar un nuevo modelo de robot que pueda apagar el scanner cuando no es necesario,
-pero eso no está disponible hoy en día, por lo que trabajaremos con robots menos eficientes que siempre
-escanean.
+Su única y gran limitación es el pequeño tamaño de batería que pueden llevar, por el espacio y peso del 
+scanner que utilizan: estos robots tienen una carga de batería que solo les permite moverse escaneando por
+unos 25 minutos. Cada movimiento con escaneo les consume 100 mAh de batería, y la carga máxima de las mismas 
+es 2500 mAh.
 
 Debido a esa limitación es que tenemos el segundo tipo de robot.
 
@@ -50,16 +47,12 @@ Debido a esa limitación es que tenemos el segundo tipo de robot.
 
 Los robots de soporte fueron diseñados para extender el tiempo de operación de los robots escaneadores 
 recargándoles sus baterías. Gracias a que los robots de soporte no tienen scanner, estos tienen mucho 
-espacio disponible extra para llevar baterías mucho más grandes, y también mucho menor consumo cuando 
-se mueven.
+espacio disponible extra para llevar baterías mucho más grandes.
 
-Estas dos ventajas permiten que los robots de soporte realicen su trabajo de reabastecimiento por 
-mucho tiempo, y extiendan así el alcance de toda la flota de robots.
+Los robots de soporte se mueven a la misma velocidad que los robots escaneadores y con el mismo 
+consumo energético: 1 minuto por casillero, por 100 mAh por movimiento.
 
-Los robots de soporte se mueven a la misma velocidad que los robots escaneadores pero con muchísimo 
-menos consumo energético: 1 minuto por casillero, por solo 10 mAh por movimiento.
-
-Las baterías de los robots de soporte son enormes: 50000 mAh (10 veces más!).
+Las baterías de los robots de soporte son enormes: 500000 mAh (200 veces más!).
 
 Y además de moverse, tienen la capacidad de cargarle la batería a los robots escaneadores. La carga 
 es una acción que toma 5 minutos, y que solo puede realizarse si ambos robots (el escaneador y el de
@@ -73,7 +66,8 @@ soporte) están en el mismo casillero.
   batería (o menos, si el robot de soporte no llega con lo que puede ofrecerle).
 - Cuando un robot de soporte carga a un escaneador, la cantidad de mAh que le pasa, se restan de su 
   propia batería (nadie produce electricidad mágicamente).
-- La carga siempre dura 5 minutos, sin importar cuánta energía se esté transmitiendo.
+- El proceso de cargar batería a otro robot siempre dura 5 minutos, sin importar cuánta energía se 
+  esté transmitiendo.
 - No hay problemas con que un robot llegue a 0% de batería, y no hace falta que los robots vuelvan a 
   la entrada. Los robots son relativamente baratos y se los considera descartables, al final de su 
   trabajo son abandonados en la mina (su información de escaneos se recibe inalámbricamente).
