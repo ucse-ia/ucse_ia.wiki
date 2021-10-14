@@ -142,7 +142,7 @@ Como puede verse en el ejemplo, el resultado es una lista de pasos ordenada temp
 ejecutamos todos esos pasos, el mapa que usamos de ejemplo termina completamente escaneado (la
 entrada se considera escaneada al inicio).
 
-En la solución devuelta se debe garantizar quet odos los casilleros de túneles fueron escaneados, 
+En la solución devuelta se debe garantizar que todos los casilleros de túneles fueron escaneados, 
 y en el menor tiempo posible.
 
 Ejercicios:
@@ -169,7 +169,7 @@ La resolución del ejercicio debe realizarse en un archivo llamado
 `entrega1.py`, que debe ser subido a la raíz del repositorio
 git del grupo.
 
-El módulo debe tener una función llamada `planear_esacneo` que reciba los
+El módulo debe tener una función llamada `planear_escaneo` que reciba los
 parámetros mostrados anteriormente, y devuelva el resultado esperado en el 
 formato explicado anteriormente.
 
