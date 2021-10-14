@@ -6,6 +6,8 @@ con un nuevo fin: búsqueda y rescate. Gracias a sus capacidades para explorar
 terrenos peligrosos de forma autónoma, podrían utilizarse para buscar personas
 en zonas de catástrofe (terremotos, derrumbes, etc).
 
+![robot](https://i.imgur.com/IEILnZu.gif)
+
 Pero para ello es necesario realizar algunas adaptaciones al modelo actual 
 del robot explorador. Se desea lograr:
 
