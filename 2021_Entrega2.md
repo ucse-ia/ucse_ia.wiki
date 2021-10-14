@@ -63,7 +63,21 @@ Para ello, las opciones de cambios a realizar en el diseño del robot son las si
   robot ya es de 100 mAh por minuto (movimiento). Por ejemplo, la autonomía del robot con baterías chicas (5000 mAh 
   totales, pero +50 mAh de consumo por movimiento) y las adaptaciones de motores más potentes (+25 mAh),
   caja de suministros superior (+10 mAh), y sistema de video llamadas (+10 mAh) , sería de:
-  `5000 / (100 (consumo actual) + 50 (por baterías pesadas) + 25 (motores) + 10 (caja) + 10 (videollamadas)) = 25.64 minutos`
+
+```python
+   carga = 5000 
+   consumo_por_minuto = (
+     100  # consumo actual
+     + 50  # por baterías pesadas
+     + 25  # motores
+     + 10  # caja
+     + 10  # video llamadas
+   )
+   autonomía = carga / consumo_por_minuto
+   print(autonomía, "minutos")
+   >>> 25.64 minutos
+```
+
 - Solo se puede elegir un tipo de caja, un tipo de mejoras de movimientos (motores/patas/orugas), un tipo de baterías nuevas, y un tipo de sistema de comunicaciones (radios/video llamadas).
 
 # Objetivo e implementación
