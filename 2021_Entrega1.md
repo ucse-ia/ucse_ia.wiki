@@ -38,8 +38,8 @@ Se mueven a una velocidad de 1 casillero por minuto (solo moviéndose entre casi
 
 Su única y gran limitación es el pequeño tamaño de batería que pueden llevar, por el espacio y peso del 
 scanner que utilizan: estos robots tienen una carga de batería que solo les permite moverse escaneando por
-unos 25 minutos. Cada movimiento con escaneo les consume 100 mAh de batería, y la carga máxima de las mismas 
-es 2500 mAh.
+unos 10 minutos. Cada movimiento con escaneo les consume 100 mAh de batería, y la carga máxima de las mismas 
+es 1000 mAh.
 
 Debido a esa limitación es que tenemos el segundo tipo de robot.
 
