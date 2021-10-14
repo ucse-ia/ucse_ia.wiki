@@ -11,9 +11,9 @@ en zonas de catástrofe (terremotos, derrumbes, etc).
 Pero para ello es necesario realizar algunas adaptaciones al modelo actual 
 del robot explorador. Se desea lograr:
 
-- Incrementar su autonomía antes de necesitar recargas a al menos el doble 
-  de la autonomía actual. Actualmente poseen una batería de 2500 mAh y consumen
-  100 mAh por minuto, lo que les da una autonomía de 25 minutos. Se desea lograr
+- Incrementar su autonomía antes de necesitar recargas a al menos 5 veces 
+  la autonomía actual. Actualmente poseen una batería de 1000 mAh y consumen
+  100 mAh por minuto, lo que les da una autonomía de 10 minutos. Se desea lograr
   una autonomía de al menos 50 minutos.
 - Permitir moverse sobre terreno más irregular que los túneles "planos" de las 
   minas.
@@ -23,11 +23,11 @@ del robot explorador. Se desea lograr:
 
 Para ello, las opciones de cambios a realizar en el diseño del robot son las siguientes:
 
-- Pack extra de baterías chicas: incrementa la carga de las mismas de 2500 mAh a 5000 mAh, 
+- Pack extra de baterías chicas: incrementa la carga de las mismas de 1000 mAh a 5000 mAh, 
   pero por el peso extra incrementa el costo de cada movimiento en 10 mAh por minuto extras.
-- Pack extra de baterías medianas: incrementa la carga de las mismas de 2500 mAh a 7500 mAh, 
+- Pack extra de baterías medianas: incrementa la carga de las mismas de 1000 mAh a 7500 mAh, 
   pero por el peso extra incrementa el costo de cada movimiento en 20 mAh por minuto extras.
-- Pack extra de baterías grandes: incrementa la carga de las mismas de 2500 mAh a 10000 mAh, 
+- Pack extra de baterías grandes: incrementa la carga de las mismas de 1000 mAh a 10000 mAh, 
   pero por el extremo peso que poseen, el costo de cada movimiento se incrementa en 50 mAh
   extras por minuto, y solo es posible utilizarlas si se instala un sistema de orugas en 
   vez de las patas actuales del robot.
@@ -61,21 +61,21 @@ Para ello, las opciones de cambios a realizar en el diseño del robot son las si
 - Es necesario sumar el consumo extra de todas las mejoras que se vayan a instalar, para poder 
   determinar la autonomía final. Y en ello, es importante recordar que el consumo actual del 
   robot ya es de 100 mAh por minuto (movimiento). Por ejemplo, la autonomía del robot con baterías chicas (5000 mAh 
-  totales, pero +50 mAh de consumo por movimiento) y las adaptaciones de motores más potentes (+25 mAh),
+  totales, pero +1[0 mAh de consumo por movimiento) y las adaptaciones de motores más potentes (+25 mAh),
   caja de suministros superior (+10 mAh), y sistema de video llamadas (+10 mAh) , sería de:
 
 ```python
    carga = 5000 
    consumo_por_minuto = (
      100  # consumo actual
-     + 50  # por baterías pesadas
+     + 10  # por baterías nuevas
      + 25  # motores
      + 10  # caja
      + 10  # video llamadas
    )
    autonomía = carga / consumo_por_minuto
    print(autonomía, "minutos")
-   >>> 25.64 minutos
+   >>> 32.25 minutos
 ```
 
 - Solo se puede elegir un tipo de caja, un tipo de mejoras de movimientos (motores/patas/orugas), un tipo de baterías nuevas, y un tipo de sistema de comunicaciones (radios/video llamadas).
