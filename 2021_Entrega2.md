@@ -50,9 +50,9 @@ Para ello, las opciones de cambios a realizar en el diseño del robot son las si
   uso de los motores más potentes, ya que generan interferencia que las radios no pueden 
   resolver.
 - Sistema de video llamadas para comunicación de los sobrevivientes. Debido a su delicadeza, 
-  requiere el uso del par de patas extras para que el movimiento del robot sea más suave y 
-  estable, evitando que se rompan la cámara y la pantalla. Su peso incrementa el consumo del 
-  robot en 10 mAh por movimiento. 
+  requieren que el movimiento del robot sea más suave y estable, evitando que se rompan la
+  cámara y la pantalla. Eso solo puede lograrse con las orugas o con el par de patas extras.
+  Su peso incrementa el consumo del robot en 10 mAh por movimiento. 
 
 ## Aclaraciones extras importantes
 
