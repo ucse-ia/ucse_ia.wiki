@@ -63,7 +63,7 @@ soporte) están en el mismo casillero.
 - No hay límite en la cantidad de recargas. Un mismo robot escaneador puede recibir múltiples recargas.
 - No es necesario que la carga de un robot escaneador llegue a 0 mAh para ser recargado, se lo puede 
   recargar en cualquier momento, y simplemente se cargará lo que le falte para llenar nuevamente su 
-  batería (o menos, si el robot de soporte no llega con lo que puede ofrecerle).
+  batería.
 - Cuando un robot de soporte carga a un escaneador, siempre se llena la batería del robot escaneador.
 - El proceso de cargar batería a otro robot siempre dura 5 minutos, sin importar cuánta energía se 
   esté transmitiendo.
