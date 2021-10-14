@@ -6,3 +6,4 @@
 * Clase 6: [Teoría y Practica](https://www.youtube.com/watch?v=wlgKLHAlrJ0&list=PLO_FWkQTXX01RnEcfH_-dN0DEuqha-YoJ&index=7)
 * Clase 7: [Teoría](https://www.youtube.com/watch?v=RSzS1sKqG2o&list=PLO_FWkQTXX01RnEcfH_-dN0DEuqha-YoJ&index=8) [Practica](https://www.youtube.com/watch?v=Jg3QJTZXtrI&list=PLO_FWkQTXX01RnEcfH_-dN0DEuqha-YoJ&index=9)
 * Clase 8: [Teoría](https://www.youtube.com/watch?v=F4FIlZMZNkU&list=PLO_FWkQTXX01RnEcfH_-dN0DEuqha-YoJ&index=11) [Practica](https://www.youtube.com/watch?v=8EDFfeEphLE)
+* Clase 9: [Teoría](https://www.youtube.com/watch?v=3CsohNdxA_w)
