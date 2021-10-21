@@ -7,4 +7,4 @@
 * Clase 7: [Teoría](https://www.youtube.com/watch?v=RSzS1sKqG2o&list=PLO_FWkQTXX01RnEcfH_-dN0DEuqha-YoJ&index=8) [Practica](https://www.youtube.com/watch?v=Jg3QJTZXtrI&list=PLO_FWkQTXX01RnEcfH_-dN0DEuqha-YoJ&index=9)
 * Clase 8: [Teoría](https://www.youtube.com/watch?v=F4FIlZMZNkU&list=PLO_FWkQTXX01RnEcfH_-dN0DEuqha-YoJ&index=11) [Practica](https://www.youtube.com/watch?v=8EDFfeEphLE)
 * Clase 9: [Teoría](https://www.youtube.com/watch?v=3CsohNdxA_w) [Practica](https://www.youtube.com/watch?v=wEiXstsxg4k)
-* Clase 10: [Teoría y Enunciado CSP](https://www.youtube.com/watch?v=yKzAIO0rctY)
+* Clase 10: [Teoría y Enunciado CSP](https://www.youtube.com/watch?v=yKzAIO0rctY) [Practica](https://www.youtube.com/watch?v=dvZF9eHkV_w)
