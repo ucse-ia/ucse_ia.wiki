@@ -26,7 +26,7 @@ La fecha límite de entrega de este trabajo es 7 días previos al examen final. 
 
 La forma de entrega es según el enunciado, debiendo avisar de dicha entrega por medio del grupo de la materia o a las direcciones de correo personales de los profesores.
 
-A más tardar, 1 día antes del examen, se notificará la aprobación o desaprobación del trabajo práctico. En caso de desaprobar el trabajo práctico, no se podrá continuar con el examen.
+A más tardar, 1 día antes del examen, se notificará la aprobación o desaprobación del trabajo práctico. En caso de desaprobar el trabajo práctico, no se podrá continuar con el examen, quedando el alumno en calidad de *Ausente*.
 
 #### 2. Defensa del trabajo práctico programado.
 
