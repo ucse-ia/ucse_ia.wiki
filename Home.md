@@ -19,6 +19,8 @@ Ejercicios sobre la materia: [Listado ejercicios](https://goo.gl/Icfoqp)
 
 [Entregas 2021](2021_Entregas)
 
+[Examen Libre](examen_libre)
+
 Años anteriores.
 ================
 
