@@ -14,6 +14,7 @@ Específicamente, este nuevo programa debe generar mapas que cumplan con las sig
 - Los objetivos no pueden estar en las mismas posiciones que paredes, porque impedirían ganar.
 - El juego no debe estar ya ganado. Es decir, las cajas no pueden estar **todas** ya ubicadas en las posiciones objetivos. Lo que sí está permitido es que algunas cajas comiencen ubicadas sobre objetivos (que puede suceder en el juego real, ya que quizás hay que moverlas para ganar).
 - Las cajas no deben tener más de una pared adyacente, ya que eso incrementa mucho las chances de que la caja nunca pueda ser movida. Las cajas en los bordes son un caso especial: no deberían tener **ninguna** pared adyacente, ya que el borde implica que ya tienen una "pared" al lado.  
+- No se pueden ubicar cajas en las esquinas del mapa, ya que nunca podrían ser movidas.
 
 # Implementación
 
