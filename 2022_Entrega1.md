@@ -65,15 +65,9 @@ ejecutamos todos esos pasos, el juego debería finalizar correctamente (todas la
 Ejercicios:
 ===========
 
-1.  Implementar la formulación del problema como problema de búsqueda
-   ​tradicional para ser resuelto con SimpleAI, incluyendo definición de
-   ​la clase problema y sus métodos: `cost`, `actions`, `result`,
-   ​`is_goal` y `heuristic` (la heurística puede ser poco precisa, pero
-   ​**debe** ser admisible).
+1.  Implementar la formulación del problema como problema de búsqueda ​tradicional para ser resuelto con SimpleAI, incluyendo definición de ​la clase problema y sus métodos: `cost`, `actions`, `result`, `is_goal` y `heuristic` (la heurística puede ser poco precisa, pero **debe** ser admisible).
 
-2. Implementar la función `jugar` con **exactamente** la api detallada
-  ​en la sección anterior (tanto para los datos esperados de entrada, como 
-  ​para el resultado devuelto).
+2. Implementar la función `jugar` con **exactamente** la api detallada ​en la sección anterior (tanto para los datos esperados de entrada, como para el resultado devuelto).
 
 Formato de entrega:
 ===================
