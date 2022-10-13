@@ -15,7 +15,7 @@ Y finalmente: las partidas tienen un límite de movimientos posibles, luego de l
 
 # Implementación
 
-La implementación consistirá en tener una función `jugar_sokoban` que recibirá como parámetros el mapa (paredes), las posiciones actuales de las cajas y el jugador, las posiciones objetivos, y la cantidad máxima de movimientos, y deberá devolver como resultado la secuencia de botones que el jugador debe presionar en su joystick para ganar el juego (arriba / abajo / izquierda / derecha). 
+La implementación consistirá en tener una función `jugar` que recibirá como parámetros el mapa (paredes), las posiciones actuales de las cajas y el jugador, las posiciones objetivos, y la cantidad máxima de movimientos, y deberá devolver como resultado la secuencia de botones que el jugador debe presionar en su joystick para ganar el juego (arriba / abajo / izquierda / derecha). 
 
 Por ejemplo, que se pueda llamar a la función de esta manera:
 
