@@ -44,7 +44,7 @@ secuencia = jugar(
 )
 ```
 
-El resultado deberá ser una lista de tuplas con la siguiente estructura:
+El resultado deberá ser una lista de strings con la siguiente estructura:
 
 ```python
 print(secuencia)
