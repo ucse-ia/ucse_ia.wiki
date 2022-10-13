@@ -86,7 +86,7 @@ formato explicado anteriormente.
 
 Al importar el módulo, **no** se debe ejecutar sola ninguna búsqueda que demore. 
 Solo se deben ejecutar búsquedas cuando se llama a la función `jugar`. 
-Recuerden usar el truco del `if __name__ == `__main__`:` que vimos en clases si 
+Recuerden usar el truco del `if __name__ ...` que vimos en clases si 
 quieren tener búsquedas de ejemplo en el mismo archivo, o si no en este archivo solo
 dejen la entrega, y para pruebas hagan otro script .py que importe `jugar` y ejecute
 las pruebas que ustedes quieren hacer. 
@@ -149,8 +149,4 @@ la última linea en rojo, que les dice cuántos tests fallaron en total.
 
 Notas útiles:
 
-- Los viewers son útiles para probar y visualizar cosas, encontrar
-  ​problemas, etc. Pero **recuerden** desactivarlos para la versión
-  ​entregada, de lo contrario cuando la corrección automática trate de
-  ​llamar a los algoritmos, se va a quedar tildada esperando o va a
-  ​demorar demasiado.
+- Los viewers son útiles para probar y visualizar cosas, encontrar ​problemas, etc. Pero **recuerden** desactivarlos para la versión entregada, de lo contrario cuando la corrección automática trate de ​llamar a los algoritmos, se va a quedar tildada esperando o va a ​demorar demasiado.
