@@ -154,5 +154,3 @@ Notas útiles:
   ​entregada, de lo contrario cuando la corrección automática trate de
   ​llamar a los algoritmos, se va a quedar tildada esperando o va a
   ​demorar demasiado.
-- También **recuerden** que el módulo no debe ejecutar ninguna búsqueda 
-  al ser importado, solo cuando se llama a la función.
