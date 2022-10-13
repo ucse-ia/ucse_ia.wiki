@@ -18,12 +18,12 @@ Específicamente, este nuevo programa debe generar mapas que cumplan con las sig
 
 # Implementación
 
-La implementación consistirá en tener una función `armar_mapa` que recibirá como parámetros el tamaño del mapa, la cantidad de paredes, y la cantidad de cajas/objetivos, y devolverá un diccionario indicando las posiciones para las paredes, cajas, objetivos, y el jugador.
+La implementación consistirá en tener una función `armar_mapa` que recibirá como parámetros el tamaño del mapa, la cantidad de paredes, y la cantidad de cajas/objetivos, y devolverá las posiciones para las paredes, cajas, objetivos, y el jugador.
 
 Por ejemplo, que se pueda llamar a la función de esta manera:
 
 ```python
-mapa = armar_mapa(
+mapa_resultante = armar_mapa(
   filas=5,
   columnas=4,
   cantidad_paredes=3,
@@ -34,16 +34,24 @@ mapa = armar_mapa(
 Y el resultado sea por ejemplo:
 
 ```python
-print(mapa)
-{
-  "paredes": [(1, 3), (2, 0), (2, 1)],
-  "cajas": [(3, 2), (1, 2)],
-  "objetivos": [(3, 2), (1, 4)],
-  "jugador": (0, 3),
-}
+print(mapa_resultante)
+(
+  # posiciones paredes
+  [(1, 3), (2, 0), (2, 1)],
+  # posiciones cajas
+  [(3, 2), (1, 2)],
+  # posiciones objetivos
+  [(3, 2), (1, 4)],
+  # posición jugador
+  (0, 3),
+)
 ```
 
-Como puede verse en el ejemplo, el resultado indica la lista de coordenadas para las cosas de cada tipo, excepto para el jugador, donde simplemente se retorna la única coordenada que le fue elegida.
+Como puede verse en el ejemplo, el resultado es una tupla de cuatro elementos:
+- el primer elemento es la lista de coordenadas de las paredes
+- el segundo, la lista de coordenadas de las cajas
+- el tercero, coordenadas de los objetivos
+- y el último elemento, es solo la coordenada del jugador (no es una lista)
 
 En la solución devuelta se debe garantizar que todos los requerimientos son cumplidos, y todas
 las limitaciones son respetadas.
