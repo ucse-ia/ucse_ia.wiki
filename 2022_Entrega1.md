@@ -105,7 +105,7 @@ les recomendamos que los ejecuten cada vez que quieran probar cosas, y
 que si tienen problemas nos envíen siempre el resultado de correrlos.
 
 Para correr los tests, deben bajar el archivo `test_entrega1.py` del 
-directorio `2022` en el repo de la cátedra ([este archivo](https://github.com/ucse-ia/ucse_ia/blob/master/2022/test_entrega1.py)) [PENDIENTE! LES AVISAMOS CUANDO ESTÉ], y ubicarlo en la raíz del 
+directorio `2022` en el repo de la cátedra ([este archivo](https://github.com/ucse-ia/ucse_ia/blob/master/2022/test_entrega1.py)), y ubicarlo en la raíz del 
 repositorio del grupo. Una vez allí, instalen las dependencias necesarias 
 para correrlo dentro de un virtualenv:
 
@@ -128,18 +128,14 @@ pueden preguntar en el grupo todo lo que necesiten!**
 
 El resultado de una corrida exitosa de tests se ve así:
 
-[EJEMPLO DEL AÑO PASADO, SE VA A ACTUALIZAR CUANDO TENGAMOS LOS TESTS DE ESTE AÑO]
-
 ![image](https://i.imgur.com/LdPko9m.png)
 
-(ejemplo con pocos tests, pero la cantidad de tests va a ir creciendo a
+(ejemplo con pocos tests de otro año, pero la cantidad de tests va a ir creciendo a
 ​medida que agreguemos casos de ejemplo. Mantengan actualizado el 
 ​archivo de tests que tienen bajado!)
 
 Mientras que el resultado cuando hay errores o advertencias 
 (recuerden mirar ambas cosas!) se ve así:
-
-[EJEMPLO DEL AÑO PASADO, SE VA A ACTUALIZAR CUANDO TENGAMOS LOS TESTS DE ESTE AÑO]
 
 ![image](https://i.imgur.com/hDJiYxY.png)
 
