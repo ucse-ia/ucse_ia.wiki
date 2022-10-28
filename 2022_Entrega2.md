@@ -102,7 +102,7 @@ les recomendamos que los ejecuten cada vez que quieran probar cosas, y
 que si tienen problemas nos envíen siempre el resultado de correrlos.
 
 Para correr los tests, deben bajar el archivo `test_entrega2.py` del 
-directorio `2022` en el repo de la cátedra ([este archivo](https://github.com/ucse-ia/ucse_ia/blob/master/2022/test_entrega2.py)) [PENDIENTE! LES AVISAMOS CUANDO ESTÉ], y ubicarlo en la raíz del repositorio del grupo. Una vez allí, con las
+directorio `2022` en el repo de la cátedra ([este archivo](https://github.com/ucse-ia/ucse_ia/blob/master/2022/test_entrega2.py)), y ubicarlo en la raíz del repositorio del grupo. Una vez allí, con las
 dependencias ya instaladas en la Entrega 1, pueden correr los tests 
 con este comando:
 
