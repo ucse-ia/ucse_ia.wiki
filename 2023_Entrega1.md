@@ -79,6 +79,8 @@ print(secuencia)
 
 La secuencia tiene que ser válida (las piezas tienen que poder realizar esos movimientos en ese orden), tiene que terminar con la pieza objetivo tocando la salida con alguna de sus partes (no importa cual de sus partes! :D), y tiene que ser la secuencia más corta posible de acciones que resuelvan el problema. 
 
+Aclaración importante: todos los ejes comienzan en 0 (pisos, filas y columnas). Por ejemplo, un juego de 3 pisos tiene los pisos 0, 1 y 2.
+
 Ejercicios:
 ===========
 
