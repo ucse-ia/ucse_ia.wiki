@@ -43,25 +43,25 @@ posiciones_piezas = armar_tablero(
 Formas disponibles (manteniendo siempre esta orientación, asumiendo un tablero donde las filas comienzan arriba, y las columnas comienzan a la izquierda):
 
 ``` 
-"L"  =  X
-        XX
+"L"  =  ▮
+        ▮▮
 
-"T"  =  XXX
-         X
+"T"  =  ▮▮▮
+         ▮
 
-"O"  =  XX 
-        XX 
+"O"  =  ▮▮ 
+        ▮▮ 
 
-"I"  =  X 
-        X 
-        X
+"I"  =  ▮
+        ▮ 
+        ▮
 
-"-"  =  XXX
+"-"  =  ▮▮▮
 
-"Z"  =  XX 
-         XX 
+"Z"  =  ▮▮ 
+         ▮▮ 
 
-"."  =  X
+"."  =  ▮
 ```
 
 El resultado debería ser un diccionario donde por cada pieza se indique la coordenada (fila, columna, piso) de su casillero superior izquierdo. Por ejemplo, para una pieza de tipo "T", se indicaría la coordenada de la punta izquierda de la barrita superior de la T.
