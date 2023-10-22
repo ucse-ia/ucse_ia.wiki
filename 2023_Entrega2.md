@@ -16,7 +16,7 @@ En particular, este nuevo bot debe poder recibir una especificación de tablero 
 
 # Implementación
 
-La implementación consistirá en tener una función `armar_tablero` que recibirá como parámetros el tamaño del mapa (filas, columnas y pisos), la posición de la salida (fila, columna y piso), la lista de piezas, y el id de la pieza que hay que llevar hasta la salida. 
+La implementación consistirá en tener una función `armar_tablero` que recibirá como parámetros el tamaño del mapa (pisos, filas y columnas), la posición de la salida (piso, fila, columna), la lista de piezas, y el id de la pieza que hay que llevar hasta la salida. 
 
 Por ejemplo, que se pueda llamar a la función de esta manera:
 
@@ -64,7 +64,7 @@ Formas disponibles (manteniendo siempre esta orientación, asumiendo un tablero 
 "."  =  ▊
 ```
 
-El resultado debería ser un diccionario donde por cada pieza se indique la coordenada (fila, columna, piso) de su casillero superior izquierdo. Por ejemplo, para una pieza de tipo "T", se indicaría la coordenada de la punta izquierda de la barrita superior de la T.
+El resultado debería ser un diccionario donde por cada pieza se indique la coordenada (piso, fila, columna) de su casillero superior izquierdo. Por ejemplo, para una pieza de tipo "T", se indicaría la coordenada de la punta izquierda de la barrita superior de la T.
 
 Ejemplo de resultado:
 
