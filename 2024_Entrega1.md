@@ -3,7 +3,7 @@ Sort Em All!
 
 Se desea programar un bot que pueda jugar a un popular juego de ingenio del que hay muchas variantes en las tiendas de aplicaciones móviles: ordenar líquidos de colores en frascos que comienzan desordenados.
 
-![inicio_fin](https://i.imgur.com/dVxthZE.png)
+<img src="https://i.imgur.com/9TT21PT.png" height="400">
 
 En este juego solo podemos volcar líquidos de un frasco a otro siempre y cuando se cumpla alguna de estas dos condiciones:
 
