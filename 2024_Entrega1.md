@@ -81,7 +81,7 @@ El resultado deberá ser una lista de los pasos a realizar para ganar el juego. 
 Por ejemplo, un resultado podría ser el siguiente:
 
 ```python
-print(transferencias)
+print(pasos)
 [
     (1, 2),
     (3, 9),
@@ -90,7 +90,7 @@ print(transferencias)
 ]
 ```
 
-La secuencia de transferencias tiene que ser válida (se tienen que poder realizar esos movimientos en el juego), y al terminar debe dejar el juego ganado (un frasco lleno de cada color disponible).
+La secuencia de pasos tiene que ser válida (se tienen que poder realizar esos movimientos en el juego), y al terminar debe dejar el juego ganado (un frasco lleno de cada color disponible).
 
 Todos los casos que vamos a probar son resolubles. Pero consejo importante! El método de búsqueda A-estrella puede ser excesivamente lento para los casos difíciles!! Una alternativa es utilizar Búsqueda Avara para esos casos (decidiendo en base al parámetro `dificil`). 
 
