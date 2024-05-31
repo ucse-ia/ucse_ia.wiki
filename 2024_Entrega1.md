@@ -45,7 +45,12 @@ Si tienen ganas de probar, la versión de referencia que vamos a utilizar es la 
 
 # Implementación
 
-La implementación consistirá en tener una función `jugar` que recibirá como parámetros una tupla de frascos. Cada frasco será a su vez una tupla indicando los colores que hay en el mismo, ordenados de abajo hacia arriba (es decir, el primer color es el líquido del fondo del frasco, y el último color es el líquido superior). 
+La implementación consistirá en tener una función `jugar` que recibirá como parámetros:
+
+- una tupla de frascos
+- y un booleano indicando si se trata de un caso dificil de resolver o no
+
+Cada frasco será a su vez una tupla indicando los colores que hay en el mismo, ordenados de abajo hacia arriba (es decir, el primer color es el líquido del fondo del frasco, y el último color es el líquido superior). 
 
 Cada "cuarto" del frasco es un valor dentro de la tupla, sin importar si es igual al "cuarto" anterior. Cuando un frasco tiene menos que cuatro "cuartos" de líquido, la tupla simplemente termina antes. Se asume que todos los frascos tienen capacidad de 4 cuartos.
 
@@ -67,7 +72,8 @@ pasos = jugar(
         ("azul", "naranja", "rosa"),              # frasco 7
         ("lila", "lila", "lila"),                 # frasco 8, notar la repetición de colores para cada cuarto
         (),                                       # frasco 9, notar que una tupla de largo 0 es un frasco vacío
-    )
+    ),
+    dificil=True,
 )
 ```
 El resultado deberá ser una lista de los pasos a realizar para ganar el juego. Cada paso debe ser una tupla con dos números: el frasco de origen, y el frasco de destino (los frascos se enumeran de 1 a N!).
@@ -86,7 +92,9 @@ print(transferencias)
 
 La secuencia de transferencias tiene que ser válida (se tienen que poder realizar esos movimientos en el juego), y al terminar debe dejar el juego ganado (un frasco lleno de cada color disponible).
 
-Todos los casos que vamos a probar son resolubles.
+Todos los casos que vamos a probar son resolubles. Pero consejo importante! El método de búsqueda A-estrella puede ser excesivamente lento para los casos difíciles!! Una alternativa es utilizar Búsqueda Avara para esos casos (decidiendo en base al parámetro `dificil`). 
+
+Para los casos fáciles, exigiremos encontrar la solución óptima. Para los casos difíciles, solo exigiremos encontrar alguna solución, cualquiera sirve.
 
 Ejercicios:
 ===========
