@@ -24,7 +24,7 @@ Algunos ejemplos útiles:
 
 <img src="https://i.imgur.com/NrdSrOv.png" height="500">
 
-En este ejemplo vemos que al volcar **solo se pasó el líquido rojo** del frasco de origen. No se transfiere el líquido azul que había debajo del rojo, este queda en el frasco de origen. Nunca se transfiere líquido de más de un color, solo se transfiere del color superior del frasco de origen.
+En este ejemplo vemos que al volcar **solo se pasó el líquido azul** del frasco de origen. No se transfiere el líquido rojo que había debajo del azul, este queda en el frasco de origen. Nunca se transfiere líquido de más de un color, solo se transfiere del color superior del frasco de origen.
 
 <img src="https://i.imgur.com/vjwB0X4.png" height="500">
 
