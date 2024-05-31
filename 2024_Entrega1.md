@@ -20,7 +20,7 @@ Y al volcar, se transfiere **todo el líquido que se pueda del color superior**.
 
 Lógicamente, no se puede agregar más líquido que lo que un frasco puede contener, así que en caso de que el frasco de destino se llene, se detiene la transferencia y queda líquido en el de origen.
 
-Por ejemplo:
+Algunos ejemplos útiles:
 
 <img src="https://i.imgur.com/NrdSrOv.png" height="500">
 
