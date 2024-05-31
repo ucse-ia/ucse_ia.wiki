@@ -168,6 +168,9 @@ El resultado de una corrida exitosa de tests se ve así:
 medida que agreguemos casos de ejemplo. Mantengan actualizado el 
 archivo de tests que tienen bajado!)
 
+Y utilizando `pytest -v -s` pueden ver mucha más info de debug sobre las soluciones 
+que devuelven en cada caso!
+
 Mientras que el resultado cuando hay errores o advertencias 
 (recuerden mirar ambas cosas!) se ve así:
 
