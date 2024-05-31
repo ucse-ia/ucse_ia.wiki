@@ -3,7 +3,7 @@ Sort Em All!
 
 Se desea programar un bot que pueda jugar a un popular juego de ingenio del que hay muchas variantes en las tiendas de aplicaciones móviles: ordenar líquidos de colores en frascos que comienzan desordenados.
 
-<img src="https://i.imgur.com/9TT21PT.png" height="400">
+<img src="https://i.imgur.com/9TT21PT.png" height="500">
 
 En este juego solo podemos volcar líquidos de un frasco a otro siempre y cuando se cumpla alguna de estas dos condiciones:
 
@@ -12,7 +12,7 @@ En este juego solo podemos volcar líquidos de un frasco a otro siempre y cuando
 
 Por ejemplo:
 
-![ejemplo_destinos](https://i.imgur.com/TKP0lgs.png)
+<img src="https://i.imgur.com/TKP0lgs.png" height="500">
 
 En este caso si elegimos pasar líquido desde el frasco 6, solo podemos volcar hacia el frasco 7 (coinciden sus colores superiores: naranja), o hacia el frasco 4 (porque está vacío). No podemos pasar líquido del frasco 6 a ningún otro frasco en este momento.
 
@@ -22,11 +22,11 @@ Lógicamente, no se puede agregar más líquido que lo que un frasco puede conte
 
 Por ejemplo:
 
-![volcar1](https://i.imgur.com/NrdSrOv.png)
+<img src="https://i.imgur.com/NrdSrOv.png" height="500">
 
 En este ejemplo vemos que al volcar **solo se pasó el líquido rojo** del frasco de origen. No se transfiere el líquido azul que había debajo del rojo, este queda en el frasco de origen. Nunca se transfiere líquido de más de un color, solo se transfiere del color superior del frasco de origen.
 
-![volcar2](https://i.imgur.com/vjwB0X4.png)
+<img src="https://i.imgur.com/vjwB0X4.png" height="500">
 
 En este segundo ejemplo vemos lo que sucede cuando no hay lugar suficiente en el frasco de destino: no había lugar para recibir todo el líquido rosado del frasco de origen, por lo que se recibió lo que se podía, y el resto quedó en el frasco de origen. También podemos ver en este ejemplo cómo el frasco de destino recibe **todo el líquido que pueda**, no podemos elegir pasar "solo un poco". Se transfiere hasta que no haya más de ese color en el origen, o se llene el destino.
 
@@ -34,7 +34,7 @@ Es importante remarcar que si hay líquido de otro color en el medio (por ejempl
 
 Finalmente, un detalle muy importante: cuando un frasco está lleno con líquido de un solo color, **se cierra y ya no se puede sacar líquido de ese frasco**.
 
-![ejemplo_destinos](https://i.imgur.com/TKP0lgs.png)
+<img src="https://i.imgur.com/TKP0lgs.png" height="500">
 
 En este ejemplo, los frascos 3, 5, 8 y 9 ya están llenos de un solo color y tapados. No se los puede usar más para jugar.
 
@@ -51,7 +51,7 @@ Cada "cuarto" del frasco es un valor dentro de la tupla, sin importar si es igua
 
 Por ejemplo, para este juego:
 
-![ejemplo_random](https://i.imgur.com/cWb5Fyv.png)
+<img src="https://i.imgur.com/cWb5Fyv.png" height="500">
 
 La función `jugar` va a ser llamada de esta manera:
 
