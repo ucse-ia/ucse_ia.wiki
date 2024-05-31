@@ -64,7 +64,7 @@ transferencias = jugar(
         ("rosa", "rojo", "celeste", "celeste"),   # frasco 4
         ("rojo", "azul", "lila"),                 # frasco 5
         ("verde", "naranja", "celeste", "rojo"),  # frasco 6
-        ("azul", "naranja", "rosa", ""),          # frasco 7
+        ("azul", "naranja", "rosa"),              # frasco 7
         ("lila", "lila", "lila"),                 # frasco 8, notar la repetición de colores para cada cuarto
         (),                                       # frasco 9, notar que una tupla de largo 0 es un frasco vacío
     )
