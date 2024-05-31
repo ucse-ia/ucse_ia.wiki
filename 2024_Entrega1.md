@@ -56,7 +56,7 @@ Por ejemplo, para este juego:
 La función `jugar` va a ser llamada de esta manera:
 
 ```python
-transferencias = jugar(
+pasos = jugar(
     frascos=(
         ("verde", "azul", "rojo", "naranja"),     # frasco 1, notar el orden de los colores
         ("azul", "rosa", "naranja"),              # frasco 2, notar que es de largo 3, queda un espacio vacío
@@ -70,7 +70,7 @@ transferencias = jugar(
     )
 )
 ```
-El resultado deberá ser una lista de los transferencias a realizar para ganar el juego. Cada transferencia debe ser una tupla con dos números: el frasco de origen, y el frasco de destino (los frascos se enumeran de 1 a N!).
+El resultado deberá ser una lista de los pasos a realizar para ganar el juego. Cada paso debe ser una tupla con dos números: el frasco de origen, y el frasco de destino (los frascos se enumeran de 1 a N!).
 
 Por ejemplo, un resultado podría ser el siguiente:
 
