@@ -13,7 +13,7 @@ tendremos en cuenta los frascos que comienzan vacíos, ya que no hay nada que re
 
 Las reglas a seguir son las siguientes:
 
-- Debe haber exáctamente 4 segmentos de cada color, ni más ni menos, de lo contrario no se podría resolver el juego.
+- No puede haber más de 4 segmentos de un mismo color, de lo contrario no se podría resolver el juego.
 - Ningún frasco debe comenzar resuelto. Es decir, ningún frasco debe tener 4 segmentos del mismo color.
 - Ningún color puede comenzar con todos sus segmentos en el fondo de 4 frascos, porque se trataría de una situación 
   excesivamente difícil de resolver.
