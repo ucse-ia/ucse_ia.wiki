@@ -19,6 +19,7 @@ Las reglas a seguir son las siguientes:
   excesivamente difícil de resolver.
 - Debe haber al menos un frasco que tenga 4 colores diferentes en su contenido (por ejemplo, `"rojo", "verde", "azul", "naranja"`; 
   un frasco que tiene `"rojo", "verde", "rojo", "azul"` NO tiene 4 colores, sino 3).
+- Debe haber al menos un color que esté separado en 4 frascos diferentes.
 - Si dos frascos son adyacentes, deben compartir al menos un color.
 - No puede haber dos frascos exáctamente iguales.
 
@@ -31,22 +32,22 @@ Si el programa recibe dicha data, debe utilizarla sin modificarla, y solo rellen
 La implementación consistirá en tener una función `armar_nivel` que recibirá como parámetros:
 
 - la lista de colores disponibles
-- la cantidad de frascos
 - y una lista de contenidos ya elegidos para algunos de sus frascos (que puede ser vacía, y puede contener frascos incompletos)
 
-Cada frasco del tercer parámetro será a su vez una tupla indicando los colores que hay en el mismo, ordenados de abajo hacia arriba (es decir, el primer color es el líquido del fondo del frasco, y el último color es el líquido superior). 
+Cada frasco del segundo parámetro será a su vez una tupla indicando los colores que hay en el mismo, ordenados de abajo hacia arriba (es decir, el primer color es el líquido del fondo del frasco, y el último color es el líquido superior). 
+
+Se asume que la cantidad de frascos es igual a la cantidad de colores diferentes (ej: un problema con 3 colores diferentes, requerirá 3 frascos).
 
 Por ejemplo, la función `armar_nivel` podría ser llamada con los siguientes parámetros:
 
 
 ```python
 frascos = armar_nivel(
-    colores=["rojo", "verde", "azul", "amarillo"],
-    cantidad_frascos=4,
+    colores=["rojo", "verde", "azul", "amarillo"],  # 4 colores, por lo que deberemos armar 4 frascos
     contenidos_parciales=[
         ("verde", "azul", "rojo", "rojo"),     # el frasco 1 ya está completo
         ("verde", "rojo"),                     # el frasco 2 ya tiene dos segmentos completos, hay que rellenar el resto
-                                               # los frascos 3 y 4 no vinieron definidos, por lo que tenemos completa libertad en ellos
+                                               # los frascos 3 y 4 no vinieron definidos, por lo que tenemos más libertad en ellos
     ],
 )
 ```
