@@ -18,6 +18,7 @@ Las reglas a seguir son las siguientes:
 - Ningún color puede comenzar con todos sus segmentos en el fondo de 4 frascos, porque se trataría de una situación 
   excesivamente difícil de resolver.
 - Si dos frascos son adyacentes, deben compartir al menos un color.
+- Si dos frascos son adyacentes, no pueden tener más de 6 colores diferentes entre ambos, para evitar situaciones demasiado complejas.
 - No puede haber dos frascos exáctamente iguales.
 
 Además se desea poder "ayudar" al programa proveyéndole opcionalmente algunos segmentos de colores ya ubicados en los frasacos. 
