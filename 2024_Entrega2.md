@@ -13,9 +13,11 @@ tendremos en cuenta los frascos que comienzan vacíos, ya que no hay nada que re
 
 Las reglas a seguir son las siguientes:
 
+- Todos los frascos tienen capacidad de 4 segmentos.
+- Todos los frascos deben llenarse hasta el tope.
 - No puede haber más de 4 segmentos de un mismo color, de lo contrario no se podría resolver el juego.
 - Ningún frasco debe comenzar resuelto. Es decir, ningún frasco debe tener 4 segmentos del mismo color.
-- Ningún color puede comenzar con todos sus segmentos en el fondo de 4 frascos, porque se trataría de una situación 
+- Ningún color puede comenzar con todos sus segmentos en el fondo de frascos, porque se trataría de una situación 
   excesivamente difícil de resolver.
 - Si dos frascos son adyacentes, deben compartir al menos un color.
 - Si dos frascos son adyacentes, no pueden tener más de 6 colores diferentes entre ambos, para evitar situaciones demasiado complejas.
@@ -24,6 +26,7 @@ Las reglas a seguir son las siguientes:
 Además se desea poder "ayudar" al programa proveyéndole opcionalmente algunos segmentos de colores ya ubicados en los frasacos. 
 Si el programa recibe dicha data, debe utilizarla sin modificarla, y solo rellenar lo que falta.
 
+Se asume que la cantidad de frascos es igual a la cantidad de colores diferentes (ej: un problema con 3 colores diferentes, requerirá 3 frascos).
 
 # Implementación
 
@@ -33,8 +36,6 @@ La implementación consistirá en tener una función `armar_nivel` que recibirá
 - y una lista de contenidos ya elegidos para algunos de sus frascos (que puede ser vacía, y puede contener frascos incompletos)
 
 Cada frasco del segundo parámetro será a su vez una tupla indicando los colores que hay en el mismo, ordenados de abajo hacia arriba (es decir, el primer color es el líquido del fondo del frasco, y el último color es el líquido superior). 
-
-Se asume que la cantidad de frascos es igual a la cantidad de colores diferentes (ej: un problema con 3 colores diferentes, requerirá 3 frascos).
 
 Por ejemplo, la función `armar_nivel` podría ser llamada con los siguientes parámetros:
 
