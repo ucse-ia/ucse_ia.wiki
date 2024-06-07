@@ -17,9 +17,6 @@ Las reglas a seguir son las siguientes:
 - Ningún frasco debe comenzar resuelto. Es decir, ningún frasco debe tener 4 segmentos del mismo color.
 - Ningún color puede comenzar con todos sus segmentos en el fondo de 4 frascos, porque se trataría de una situación 
   excesivamente difícil de resolver.
-- Debe haber al menos un frasco que tenga 4 colores diferentes en su contenido (por ejemplo, `"rojo", "verde", "azul", "naranja"`; 
-  un frasco que tiene `"rojo", "verde", "rojo", "azul"` NO tiene 4 colores, sino 3).
-- Debe haber al menos un color que esté separado en 4 frascos diferentes.
 - Si dos frascos son adyacentes, deben compartir al menos un color.
 - No puede haber dos frascos exáctamente iguales.
 
