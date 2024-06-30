@@ -4,7 +4,14 @@ Inteligencia Artificial - UCSE DAR
 Grupo de discusión (para consultas, debates, etc.):
 [ucse-ia](https://groups.google.com/group/ucse-ia)
 
+Ex-grupo de discusión sobre temas del segundo cuatrimestre (para buscar info útil):
+[ucse-ml](https://groups.google.com/u/1/g/ucse-ml)
+
 Material extra: [MaterialExtra](MaterialExtra)
+
+[Examen Libre](<Examen libre>)
+
+## Primer cuatrimestre
 
 Instalación de las cosas necesarias para la práctica:
 [InstalacionDependencias](InstalacionDependencias)
@@ -19,7 +26,17 @@ Ejercicios sobre la materia: [Listado ejercicios](https://goo.gl/Icfoqp)
 
 [Entregas 2024](2024_Entregas)
 
-[Examen Libre](<Examen libre>)
+
+
+## Segundo cuatrimestre
+
+Clases y temas: [Clases2024](https://github.com/ucseia/ucse-ia/wiki/Clases2024)
+
+Grupos: [Grupos 2024](https://github.com/ucseia/ucse-ia/wiki/Grupos-2024)
+
+Consignas TPs:
+[TP1_2024](https://github.com/ucseia/ucse-ia/wiki/TP1_2024)
+
 
 Años anteriores.
 ================
