@@ -30,12 +30,12 @@ Ejercicios sobre la materia: [Listado ejercicios](https://goo.gl/Icfoqp)
 
 ## Segundo cuatrimestre
 
-Clases y temas: [Clases 2024](https://github.com/ucseia/ucse-ia/wiki/Clases-2024)
+Clases y temas: [Clases 2024](https://github.com/ucse-ia/ucse-ia/wiki/Clases-2024)
 
-Grupos: [Grupos 2024](https://github.com/ucseia/ucse-ia/wiki/Grupos-2024)
+Grupos: [Grupos 2024](https://github.com/ucse-ia/ucse-ia/wiki/Grupos-2024)
 
 Consignas TPs:
-[TP1 2024](https://github.com/ucseia/ucse-ia/wiki/TP1-2024)
+[TP1 2024](https://github.com/ucse-ia/ucse-ia/wiki/TP1-2024)
 
 
 Años anteriores.
