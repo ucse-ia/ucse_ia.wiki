@@ -36,6 +36,7 @@ Grupos: [Grupos 2024](https://github.com/ucse-ia/ucse_ia/wiki/Grupos-2024)
 
 Consignas TPs:
 [TP1 2024](https://github.com/ucse-ia/ucse_ia/wiki/TP1-2024)
+[TP2 2024](https://github.com/ucse-ia/ucse_ia/wiki/TP2-2024)
 
 Presentaciones: [Slides](https://github.com/ucse-ia/ucse_ia/wiki/Slides-ML)
 
