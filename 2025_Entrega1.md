@@ -52,7 +52,7 @@ Los droides en casilleros en diagonal o más alejados, no afectan.
 
 # Implementación
 
-La implementación consistirá en tener una función `jugar` que recibirá como parámetros:
+La implementación consistirá en tener una función `play_game` que recibirá como parámetros:
 
 - `jedi_at`: la posición actual del Jedi como tupla de `(fila, columna)`.
 - `jedi_concentration`: el nivel de concentración inicial del Jedi (un número entero).
