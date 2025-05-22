@@ -74,14 +74,28 @@ En Windows pueden seguir el método para PowerShell que se detalla ahí mismo.
 
 ## 4. Instalar varias librerías de python: simpleai, pydot y flask
 
-Una vez tengan `uv` instalado, pueden crear un entorno y usarlo así:
+Una vez tengan `uv` instalado, pueden crear un nuevo entorno virtual en la carpeta donde estamos parados:
 
 ```bash
 uv venv
+```
+
+Esto crea un nuevo entorno virtual ahí mismo (crea una nueva carpeta oculta llamada
+`.venv` donde va a instalar todo).
+
+Para instalar las librerías dentro de ese entorno aislado sin necesidad de tocar el sistema entero,
+simplemente ejecutan:
+
+```bash
 uv pip install simpleai pydot flask
 ```
 
-Esto instala las librerías en un entorno aislado sin necesidad de tocar el sistema entero.
+Así, cualquier archivo de código python que quieran ejecutar dentro de esta carpeta que haga uso de las
+librerías instaladas lo corren con:
+
+```bash
+uv run mi_codigo.py
+```
 
 ## 5. Instalar git o mercurial para manejarse con los repos
 
