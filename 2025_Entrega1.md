@@ -26,17 +26,19 @@ Esto consume 1 punto de concentración y toma 1 segundo.
 
 ### Atacar a un droide con el sable láser:
 
-![image](https://github.com/user-attachments/assets/68f56434-9ba3-4435-8e0f-8ecc38f79107)
+![image](https://github.com/user-attachments/assets/c2b3cab8-0694-468b-889a-0bc190ebea73)
 
-Si se encuentra en un casillero ocupado por droides, el Jedi puede elegir destruir uno de ellos con un ataque de su sable láser.
+Si se encuentra en un casillero ocupado por droides, el Jedi puede elegir destruir **uno** de ellos con un ataque de su sable láser.
+Si había más de un droide en el casillero, los demás quedan vivos, se destruye a un solo droide.
 Esto toma 1 segundo, y consume 1 punto de concentración.
 Como el combate con sable láser requiere de concentración, no es posible realizar esta acción si no se tiene concentración suficiente.
 
 ### Atacar a droides con la Fuerza:
 
-![image](https://github.com/user-attachments/assets/52917f37-93f7-467b-9d89-32b4a0fccd93)
+![image](https://github.com/user-attachments/assets/77283dfb-9045-47b5-8bc8-de8517c3c4b0)
 
-Si se encuentra en un casillero ocupado por droides, el Jedi puede elegir destruir todos los droides del casillero con un solo ataque de onda de choque, creada mediante el uso de la Fuerza.
+Si se encuentra en un casillero ocupado por droides, el Jedi puede elegir destruir **todos** los droides del casillero con un solo ataque de onda de choque, creada mediante el uso de la Fuerza.
+Esto destruye a todos los droides del casillero, sin importar cuántos haya.
 Esto toma 2 segundos, y además consume mucha concentración: 5 puntos.
 Si el Jedi no tiene concentración suficiente, no puede realizar este ataque.
 
