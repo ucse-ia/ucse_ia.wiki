@@ -12,15 +12,21 @@ En cada turno el Jedi puede elegir realizar alguna de las siguientes acciones:
 
 ### Moverse: 
 
+![image](https://github.com/user-attachments/assets/3a3cf140-d52f-4d14-a214-3dcf20980959)
+
 El Jedi puede moverse a casilleros adyacentes (no en diagonal), y un movimiento le toma 1 segundo.
 No es posible moverse por las paredes del escenario.
 
 ### Saltar con la fuerza:
 
+![image](https://github.com/user-attachments/assets/4ba5a699-d3ba-4011-b59e-00018c586461)
+
 Si posee concentración suficiente, el Jedi puede utilizar la fuerza para saltar hacia alguno de los 4 casilleros que se encuentran en diagonal al actual.
 Esto consume 1 punto de concentración y toma 1 segundo.
 
 ### Atacar a un droide con el sable láser:
+
+![image](https://github.com/user-attachments/assets/68f56434-9ba3-4435-8e0f-8ecc38f79107)
 
 Si se encuentra en un casillero ocupado por droides, el Jedi puede elegir destruir uno de ellos con un ataque de su sable láser.
 Esto toma 1 segundo, y consume 1 punto de concentración.
@@ -28,11 +34,15 @@ Como el combate con sable láser requiere de concentración, no es posible reali
 
 ### Atacar a droides con la Fuerza:
 
+![image](https://github.com/user-attachments/assets/52917f37-93f7-467b-9d89-32b4a0fccd93)
+
 Si se encuentra en un casillero ocupado por droides, el Jedi puede elegir destruir todos los droides del casillero con un solo ataque de onda de choque, creada mediante el uso de la Fuerza.
 Esto toma 2 segundos, y además consume mucha concentración: 5 puntos.
 Si el Jedi no tiene concentración suficiente, no puede realizar este ataque.
 
 ### Descansar para recuperar concentración:
+
+![image](https://github.com/user-attachments/assets/0562eaca-f1d6-4636-8a22-40ddefb6e27c)
 
 Si el jedi se encuentra lejos de droides, puede elegir descansar durante 3 segundos para recuperar 10 puntos de concentración.
 Para ello no debe haber droides en su casillero actual, ni tampoco en sus casilleros adyacentes, ya que sus disparos impiden relajarse y concentrarse.
