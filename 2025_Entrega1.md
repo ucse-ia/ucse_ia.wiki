@@ -142,10 +142,10 @@ La entrega debería pasar todos los tests antes de ser presentada, ya que una en
 Estos tests son también muy muy MUY útiles durante el desarrollo, por lo que les recomendamos que los ejecuten cada vez que quieran probar cosas, y que si tienen problemas nos envíen siempre el resultado de correrlos.
 
 Para correr los tests, deben bajar el archivo `test_entrega1.py` del directorio `2025` en el repo de la cátedra ([este archivo](https://github.com/ucse-ia/ucse_ia/blob/master/2025/test_entrega1.py)), y ubicarlo en la raíz del repositorio del grupo.
-Una vez allí, instalen las dependencias necesarias para correrlo dentro de un virtualenv:
+Una vez allí, instalen las dependencias necesarias para correrlo dentro del entorno que recomendamos crear con uv:
 
 ```bash
-pip install pytest pytest-dependency
+uv pip install pytest pytest-dependency
 ```
 
 ([info sobre cómo usar virtualenvs](http://blog.fisadev.com/posts/virtualenvs-simplest-tutorial/))
@@ -153,7 +153,7 @@ pip install pytest pytest-dependency
 Y luego pueden correr los tests de esta forma:
 
 ```bash
-pytest -v
+uv run pytest -v
 ```
 
 Si eso no funciona, pueden estar seguros de que algo no están haciendo bien.
@@ -168,7 +168,7 @@ El resultado de una corrida exitosa de tests se ve así:
 (ejemplo con pocos tests de otro año, pero la cantidad de tests va a ir creciendo a medida que agreguemos casos de ejemplo.
 Mantengan actualizado el archivo de tests que tienen bajado!)
 
-Y utilizando `pytest -v -s` pueden ver mucha más info de debug sobre las soluciones que devuelven en cada caso!
+Y utilizando `uv run pytest -v -s` pueden ver mucha más info de debug sobre las soluciones que devuelven en cada caso!
 
 Mientras que el resultado cuando hay errores o advertencias (recuerden mirar ambas cosas!) se ve así:
 
