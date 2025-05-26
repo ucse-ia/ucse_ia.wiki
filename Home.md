@@ -24,8 +24,7 @@ Ejercicios sobre la materia: [Listado ejercicios](https://goo.gl/Icfoqp)
 
 [Videos 2021](Videos_2021)
 
-[Entregas 2024](2024_Entregas)
-
+[Entregas 2025](2025_Entregas)
 
 
 ## Segundo cuatrimestre
@@ -44,6 +43,8 @@ Presentaciones: [Slides](https://github.com/ucse-ia/ucse_ia/wiki/Slides-ML)
 
 Años anteriores.
 ================
+
+[Entregas 2024](2024_Entregas)
 
 [Entregas 2023](2023_Entregas)
 
