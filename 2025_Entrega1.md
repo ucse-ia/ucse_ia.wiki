@@ -87,9 +87,9 @@ Los tipos de acciones son los siguientes:
 
 - `"move"`: moverse. Para estas acciones, el segundo elemento de la tupla (`destino`) debe ser las coordenadas hacia donde se mueve el Jedi. Por ejemplo: `("move", (2, 4))`.
 - `"jump"`: saltar con la fuerza. Para estas acciones, el segundo elemento de la tupla son las coordenadas de destino. Por ejemplo: `("jump", (1, 4))`.
-- "slash": ataque con sable láser. Para estas acciones, el segundo elemento de la tupla es `None` (se asume que se realiza en la posición actual del Jedi). Ejemplo: `("slash", None)`.
-- "force": ataque con la fuerza. Para estas acciones, el segundo elemento de la tupla es `None` (se asume que se realiza en la posición actual del Jedi). Ejemplo: `("force", None)`.
-- "rest": descansar. Para estas acciones, el segundo elemento de la tupla es `None` (se asume que se realiza en la posición actual del Jedi). Ejemplo: `("rest", None)`.
+- `"slash"`: ataque con sable láser. Para estas acciones, el segundo elemento de la tupla es `None` (se asume que se realiza en la posición actual del Jedi). Ejemplo: `("slash", None)`.
+- `"force"`: ataque con la fuerza. Para estas acciones, el segundo elemento de la tupla es `None` (se asume que se realiza en la posición actual del Jedi). Ejemplo: `("force", None)`.
+- `"rest"`: descansar. Para estas acciones, el segundo elemento de la tupla es `None` (se asume que se realiza en la posición actual del Jedi). Ejemplo: `("rest", None)`.
 
 Por ejemplo, un resultado podría ser el siguiente:
 
