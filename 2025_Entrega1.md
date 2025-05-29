@@ -168,7 +168,7 @@ El resultado de una corrida exitosa de tests se ve así:
 (ejemplo con pocos tests de otro año, pero la cantidad de tests va a ir creciendo a medida que agreguemos casos de ejemplo.
 Mantengan actualizado el archivo de tests que tienen bajado!)
 
-Y utilizando `uv run pytest -v -s` pueden ver mucha más info de debug sobre las soluciones que devuelven en cada caso!
+Y utilizando `uv run pytest -vvv -s` pueden ver mucha más info de debug sobre las soluciones que devuelven en cada caso!
 
 Mientras que el resultado cuando hay errores o advertencias (recuerden mirar ambas cosas!) se ve así:
 
