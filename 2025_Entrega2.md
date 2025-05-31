@@ -10,7 +10,7 @@ En esta entrega no vamos a intentar resolver esos mapas, solo crearlos.
 En el mapa se deben colocar los siguientes elementos, respetando sus condiciones especiales:
 
 - 1 Jedi, que no puede colocarse en un casillero ocupado por paredes, ni tampoco puede estar completamente rodeado de paredes (tiene que tener al menos un casillero adyacente sin pared). El jedi sí puede colocarse en el mismo casillero que un grupo de robots (no es obligatorio, puede o no suceder). El Jedi NO debe comenzar en el borde del mapa tampoco.
-- Una cantidad variable de paredes, recibida como parámetro. Las paredes no se pueden ubicar en los mismos casilleros que droides o robots.
+- Una cantidad variable de paredes, recibida como parámetro. Las paredes no se pueden ubicar en los mismos casilleros que droides o robots. Las paredes tampoco se pueden ubicar en casilleros ya ocupados por otras paredes (es decir, no puede haber dos paredes en el mismo lugar).
 - Una cantidad variable de grupos de droides, con cantidades de droides especificadas para cada grupo. Por ejemplo, un caso podría requerir 2 grupos de 5 droides, 2 grupos de 3 droides, y 2 grupos de 1 droide. 
 - Los droides no pueden ubicarse en casilleros ocupados por paredes, pero sí en el casillero ocupado por el Jedi (opcionalmente, no es obligatorio).
 - No está permitido colocar dos grupos de droides en el mismo casillero. Cada grupo debe ir en un casillero diferente.
