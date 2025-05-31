@@ -2,6 +2,9 @@
 
 Se desea desarrollar un generador de mapas para el juego resuelto en la entrega anterior, donde el Jedi debe combatir drones en un mapa con obstáculos. En esta ocasión, los mapas a generar tendrán un tamaño fijo especificado por parámetros.
 
+Este programa simplemente debe ubicar elementos en el mapa, para que luego ese mapa pueda ser jugado por el bot creado en la entrega anterior.
+En esta entrega no vamos a intentar resolver esos mapas, solo crearlos.
+
 ![image](https://github.com/user-attachments/assets/65053a4a-eb63-48e3-b983-9b47b1b92a27)
 
 En el mapa se deben colocar los siguientes elementos, respetando sus condiciones especiales:
