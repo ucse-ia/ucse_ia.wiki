@@ -2,7 +2,7 @@
 
 Se desea programar un bot que pueda ganar a un viejo juego ambientado en el universo de Star Wars, donde un Jedi debe combatir contra un grupo numeroso de droides y derrotarlos en el menor **tiempo** posible.
 
-En el juego el Jedi comienza en alguna posición del mapa (que es infinito pero tiene paredes no atravesables) rodeado de muchos grupos de droides. Los diferentes casilleros pueden contener cantidades variables de droides, y todos ellos deben ser eliminados lo más rápido posible. Para ello el Jedi cuenta con un sable láser y sus abilidades en el uso de la Fuerza, que requieren de concentración. El nivel inicial de concentración del Jedi dependerá de cada partida, habiendo escenarios donde comienza muy concentrado, y otros donde comienza más agotado.
+En el juego el Jedi comienza en alguna posición del mapa (que es infinito pero tiene paredes no atravesables) rodeado de muchos grupos de droides. Los diferentes casilleros pueden contener cantidades variables de droides, y todos ellos deben ser eliminados lo más rápido posible. Para ello el Jedi cuenta con un sable láser y sus habilidades en el uso de la Fuerza, que requieren de concentración. El nivel inicial de concentración del Jedi dependerá de cada partida, habiendo escenarios donde comienza muy concentrado, y otros donde comienza más agotado.
 
 Por ejemplo, este podría ser un escenario inicial:
 
