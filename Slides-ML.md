@@ -23,7 +23,7 @@
 
 # Prácticas
 
- * [Prueba de entorno](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/prueba_entorno.ipynb)
+ * [Instalación de dependencias y prueba de entorno](https://github.com/ucseml-team/machine-learning-course/blob/master/prueba_entorno.ipynb)
  * [Intro herramientas basicas](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro_herramientas_basicas.ipynb)
  * [Intro sklearn](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/intro_sklearn.ipynb)
  * [Intro Keras](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/profes_classifier/profes_classifier.ipynb)
