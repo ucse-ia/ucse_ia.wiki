@@ -40,6 +40,8 @@ Consignas TPs:
 
 Presentaciones: [Slides](https://github.com/ucse-ia/ucse_ia/wiki/Slides-ML)
 
+Repo viejo con slides y videos de clases: [repo](https://github.com/ucseml-team/machine-learning-course/wiki)
+
 
 Años anteriores.
 ================
