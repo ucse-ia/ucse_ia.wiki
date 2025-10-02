@@ -4,14 +4,13 @@ Inteligencia Artificial - UCSE DAR
 Grupo de discusión (para consultas, debates, etc.):
 [ucse-ia](https://groups.google.com/group/ucse-ia)
 
-Ex-grupo de discusión sobre temas del segundo cuatrimestre (para buscar info útil):
-[ucse-ml](https://groups.google.com/u/1/g/ucse-ml)
-
 [Material extra](MaterialExtra)
 
 [Regularidad y promoción](https://github.com/ucse-ia/ucse_ia/wiki/Regularidad-y-promoci%C3%B3n)
 
 [Examen libre](https://github.com/ucse-ia/ucse_ia/wiki/Examen-libre)
+
+[Entregas 2025](2025_Entregas)
 
 ## Primer cuatrimestre
 
@@ -24,25 +23,19 @@ Ejercicios de práctica: [Practicas](practicas_Listado)
 
 Ejercicios sobre la materia: [Listado ejercicios](https://goo.gl/Icfoqp)
 
-[Entregas 2025](2025_Entregas)
-
 [Videos 2021](Videos_2021)
 
 
 ## Segundo cuatrimestre
 
-Clases y temas: [Clases 2024](https://github.com/ucse-ia/ucse_ia/wiki/Clases-2024)
-
-Grupos: [Grupos 2024](https://github.com/ucse-ia/ucse_ia/wiki/Grupos-2024)
-
-Consignas TPs:
-[TP1 2024](https://github.com/ucse-ia/ucse_ia/wiki/TP1-2024)
-[TP1 2024 correcciones](https://github.com/ucse-ia/ucse_ia/wiki/TP1_2024_Correcciones)
-[TP2 2024](https://github.com/ucse-ia/ucse_ia/wiki/TP2-2024)
+Grupos: [Grupos 2025](https://docs.google.com/spreadsheets/d/1_TPxoAP_QGFwufKBR6LhY0Z2O8MBvAy4dxjOi_uzTLg/edit?usp=sharing)
 
 Presentaciones: [Slides](https://github.com/ucse-ia/ucse_ia/wiki/Slides-ML)
 
 Repo viejo con slides y videos de clases: [repo](https://github.com/ucseml-team/machine-learning-course/wiki)
+
+Ex-grupo de discusión (para buscar info útil):
+[ucse-ml](https://groups.google.com/u/1/g/ucse-ml)
 
 
 Años anteriores.
