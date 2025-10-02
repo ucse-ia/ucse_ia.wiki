@@ -11,9 +11,7 @@ Ex-grupo de discusión sobre temas del segundo cuatrimestre (para buscar info ú
 
 [Regularidad y promoción](https://github.com/ucse-ia/ucse_ia/wiki/Regularidad-y-promoci%C3%B3n)
 
-[Examen Libre](<Examen libre>)
-
-[Entregas 2025](2025_Entregas)
+[Examen libre](https://github.com/ucse-ia/ucse_ia/wiki/Examen-libre)
 
 ## Primer cuatrimestre
 
@@ -25,6 +23,8 @@ Ejercicios de práctica: [Practicas](practicas_Listado)
 Última versión de las presentaciones: [Listado de presentaciones](listado_presentaciones)
 
 Ejercicios sobre la materia: [Listado ejercicios](https://goo.gl/Icfoqp)
+
+[Entregas 2025](2025_Entregas)
 
 [Videos 2021](Videos_2021)
 
