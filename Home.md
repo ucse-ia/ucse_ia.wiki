@@ -7,7 +7,9 @@ Grupo de discusión (para consultas, debates, etc.):
 Ex-grupo de discusión sobre temas del segundo cuatrimestre (para buscar info útil):
 [ucse-ml](https://groups.google.com/u/1/g/ucse-ml)
 
-Material extra: [MaterialExtra](MaterialExtra)
+[Material extra](MaterialExtra)
+
+[Regularidad y promoción](https://github.com/ucse-ia/ucse_ia/wiki/Regularidad-y-promoci%C3%B3n)
 
 [Examen Libre](<Examen libre>)
 
