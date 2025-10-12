@@ -45,7 +45,7 @@ El trabajo práctico se evaluará a través de los siguientes elementos:
 > * Evaluación de los distintos modelos y descripción del error esperable para el sistema.
 > * Conclusiones.
 
-3. Carga de resultados: Durante un período de pruebas de 7 días, cada grupo deberá cargar diariamente las predicciones para los 7 días siguientes. Esto significa que cada día se subirán 7 valores, completando un total de 49 predicciones al final de la semana.
+3. Carga de resultados: Durante un período de pruebas de 7 días, cada grupo deberá cargar diariamente las predicciones para los 7 días siguientes. Esto significa que cada día se subirán 7 valores, completando un total de 49 predicciones al final de la semana. [Enlace](https://forms.gle/rrxHpLVwZiL73Tsw7) al formulario para la carga de las predicciones.
 
 **Importante**: La calidad o precisión de las predicciones no será un factor determinante en la calificación del trabajo. El objetivo es evaluar el proceso y la metodología aplicada.
 
