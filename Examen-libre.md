@@ -14,7 +14,7 @@ El objetivo del examen libre es evaluar que el alumno adquirió los conocimiento
 
 Dado que durante el cursado de la materia se evalúa la capacidad de poner en práctica los conocimientos adquiridos, el examen libre consta de los siguientes pasos:
 
-#### 1. Entrega de un Trabajo Práctico programado. 
+#### 1. Entrega de trabajos prácticos programados
 
 Dos semanas previas a la fecha de examen final, se deben entregar los trabajos prácticos de la primer y segunda mitad de la materia, programados de forma **individual** según las condiciones escritas en los enunciados de los mismos.
 
@@ -36,12 +36,12 @@ A más tardar, 2 días antes del examen, se notificará la aprobación o desapro
 
 Esta defensa tiene como objetivo evaluar que el alumno haya fehacientemente realizado los trabajos prácticos. La defensa ocurre el mismo día que el examen final. 
 
-#### 3. Evaluación teórica oral.
+#### 3. Evaluación teórica oral
 
 Evaluación teórica de la materia. Ocurre luego de la defensa de los trabajos prácticos.
 
 
-#### 4. Evaluación escrita de la parte práctica.
+#### 4. Evaluación escrita de la parte práctica
 
 En esta evaluación se plantean problemas prácticos de igual índole que los evaluados en un examen final normal. 
 Esta instancia ocurre luego de la evaluación teorica oral.
@@ -50,6 +50,6 @@ Esta instancia ocurre luego de la evaluación teorica oral.
 
 Para aprobar la materia, el alumno debe tener aprobados los trabajos prácticos, aprobada su defensa, y obtener un puntaje de 60/100 en la evaluación teórica y práctica.
 
-## Instancias de consulta.
+## Instancias de consulta
 
 Quienes opten por hacer el examen final de forma libre podrán solicitar hasta 2 instancias de consulta para despejar dudas respecto de los trabajos prácticos y de los contenidos de la materia. 
