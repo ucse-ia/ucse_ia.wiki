@@ -16,25 +16,29 @@ Dado que durante el cursado de la materia se evalúa la capacidad de poner en pr
 
 #### 1. Entrega de un Trabajo Práctico programado. 
 
-Una semana previa a la fecha de examen final, se debe entregar el trabajo práctico programado de forma **individual** según las condiciones escritas en el enunciado del mismo.
+Dos semanas previas a la fecha de examen final, se deben entregar los trabajos prácticos de la primer y segunda mitad de la materia, programados de forma **individual** según las condiciones escritas en los enunciados de los mismos.
 
-El enunciado del trabajo práctico a utilizar es el que figura en la pagina principal de la materia, el cual corresponde al corriente año, cambiando el mismo generalmente luego de Septiembre de cada año. Por ejemplo, quien desee rendir la materia de forma libre en el examen de Noviembre 2021 hasta Septiembre de 2022, lo hará con el enunciado de 2021.
+Los enunciados de los trabajos prácticos a utilizar son los que figuran en la pagina principal de la materia, pero se debe tener en cuenta que normalmente se va actualizando la lista durante el cursado del año. Los trabajos prácticos se dividen en dos partes, una parte en el primer cuatrimestre y otra parte en el segundo cuatrimestre. Se deben entregar los trabajos prácticos más recientes que existan para cada mitad de la materia.
 
-Si quedasen dudas sobre cual es el enunciado a utilizar, se puede consultar en el grupo de la materia.
+Por ejemplo, si se rinde libre durante marzo del 2026, las versiones más recientes de los trabajos prácticos para ambos cuatrimestres a ser los trabajos del 2025. 
 
-La fecha límite de entrega de este trabajo es 7 días previos al examen final. Por ejemplo, si el examen final es el 23/12 a las 17:00, la feha límite de entrega es el 16/12 a las 17:00.
+Mientras que si en cambio se está rindiendo libre durante julio del 2026, los trabajos prácticos más recientes del primer cuatrimestre son los del 2026, mientras que los más recientes del segundo cuatrimestre son todavía los del 2025.
 
-La forma de entrega es según el enunciado, debiendo avisar de dicha entrega por medio del grupo de la materia o a las direcciones de correo personales de los profesores.
+Si quedasen dudas sobre cuáles son los enunciados a utilizar, se puede consultar en el grupo de la materia.
 
-A más tardar, 1 día antes del examen, se notificará la aprobación o desaprobación del trabajo práctico. En caso de desaprobar el trabajo práctico, no se podrá continuar con el examen, quedando el alumno en calidad de *Ausente*.
+La fecha límite de entrega de estos trabajos es 15 días previos al examen final. Por ejemplo, si el examen final es el 23/12 a las 17:00, la feha límite de entrega es el 8/12 a las 17:00.
 
-#### 2. Defensa del trabajo práctico programado.
+La forma de entrega está siempre descripta en sus enunciados, debiendo avisar de dicha entrega por medio del grupo de la materia o a las direcciones de correo personales de los profesores.
 
-Esta defensa tiene como objetivo evaluar que el alumno haya fehacientemente realizado el TP. La defensa ocurre el mismo día que el examen final. 
+A más tardar, 2 días antes del examen, se notificará la aprobación o desaprobación de los trabajos prácticos. En caso de desaprobar cualquiera de los trabajos prácticos, no se podrá continuar con el examen, quedando el alumno en calidad de *Ausente*.
+
+#### 2. Defensa de los trabajos prácticos
+
+Esta defensa tiene como objetivo evaluar que el alumno haya fehacientemente realizado los trabajos prácticos. La defensa ocurre el mismo día que el examen final. 
 
 #### 3. Evaluación teórica oral.
 
-Evaluación teórica de la materia. Ocurre luego de la defensa del trabajo práctico.
+Evaluación teórica de la materia. Ocurre luego de la defensa de los trabajos prácticos.
 
 
 #### 4. Evaluación escrita de la parte práctica.
@@ -44,8 +48,8 @@ Esta instancia ocurre luego de la evaluación teorica oral.
 
 ## Aprobación
 
-Para aprobar la materia, el alumno debe tener aprobado el trabajo práctico y su defensa y obtener un puntaje de 60/100 en la evaluación teórica y práctica.
+Para aprobar la materia, el alumno debe tener aprobados los trabajos prácticos, aprobada su defensa, y obtener un puntaje de 60/100 en la evaluación teórica y práctica.
 
 ## Instancias de consulta.
 
-Quienes opten por hacer el examen final de forma libre podrán solicitar hasta 2 instancias de consulta para despejar dudas respecto del trabajo práctico y de los contenidos de la materia. 
+Quienes opten por hacer el examen final de forma libre podrán solicitar hasta 2 instancias de consulta para despejar dudas respecto de los trabajos prácticos y de los contenidos de la materia. 
