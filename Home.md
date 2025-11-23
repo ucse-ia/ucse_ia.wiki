@@ -8,6 +8,8 @@ Grupo de discusión (para consultas, debates, etc.):
 
 [Regularidad y promoción](https://github.com/ucse-ia/ucse_ia/wiki/Regularidad-y-promoci%C3%B3n)
 
+[Examen final](https://github.com/ucse-ia/ucse_ia/wiki/Examen-final)
+
 [Examen libre](https://github.com/ucse-ia/ucse_ia/wiki/Examen-libre)
 
 [Entregas 2025](2025_Entregas)
