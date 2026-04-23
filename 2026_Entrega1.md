@@ -11,6 +11,7 @@ Pero existen algunas restricciones:
 - **Requisitos de herramientas**: Existen dos tipos de muestras de rocas. Las rocas Ígneas requieren un taladro térmico, mientras que las rocas Sedimentarias requieren un taladro de percusión.
 - **Límite de herramientas**: El rover solo puede llevar un taladro a la vez. Comienza la misión sin ninguna herramienta. Para equipar o cambiar un taladro, debe visitar una "cápsula de equipamiento" designada en el mapa.
 - **Capacidad de carga**: El rover puede llevar un máximo de 2 muestras al mismo tiempo. Para recolectar más, primero debe vaciar su carga actual en el punto de extracción.
+- **Batería limitada**: El rover tiene batería limitada, si en algún momento se queda sin batería se perdería para siempre. Por ello, su batería nunca debe llegar a 0.
 
 Para cumplir con su objetivo, el rover puede ejecutar las siguientes acciones:
 
