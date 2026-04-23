@@ -12,7 +12,7 @@ Grupo de discusión (para consultas, debates, etc.):
 
 [Examen libre](https://github.com/ucse-ia/ucse_ia/wiki/Examen-libre)
 
-[Entregas 2025](2025_Entregas)
+[Entregas 2026](2026_Entregas)
 
 ## Primer cuatrimestre
 
@@ -42,6 +42,8 @@ Ex-grupo de discusión (para buscar info útil):
 
 Años anteriores.
 ================
+
+[Entregas 2025](2025_Entregas)
 
 [Entregas 2024](2024_Entregas)
 
