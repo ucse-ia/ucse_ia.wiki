@@ -40,6 +40,8 @@ acciones = planear_rover(
 )
 ```
 
+Los valores de los parámetros pueden cambiar, y vamos a probar con diferentes escenarios posibles de distintos niveles de complejidad.
+
 El resultado deberá ser una lista de las acciones a realizar.
 Cada acción debe ser un tupla con el siguiente formato: `(str_tipo_accion, parametro_opcional)`.
 
