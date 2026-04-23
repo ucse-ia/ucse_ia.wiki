@@ -54,7 +54,7 @@ Los tipos de acciones son los siguientes:
 - `"entregar"`: entregar la carga en el punto de extracción. No requiere un segundo elemento, por lo que se debe dejar como `None`. Ejemplo: `("entregar", None)`.
 - `"recargar"`: desplegar paneles solares para recargar la batería. No requiere un segundo elemento, por lo que se debe dejar como `None`. Ejemplo: `("recargar", None)`.
 
-Por ejemplo, un resultado (incompleto de ejemplo) podría ser el siguiente:
+Por ejemplo, un resultado (incompleto, ilustrativo) podría ser el siguiente:
 
 ```python
 print(acciones)
