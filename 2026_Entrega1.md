@@ -19,7 +19,7 @@ Para cumplir con su objetivo, el rover puede ejecutar las siguientes acciones:
 - **Sobremarcha (Overdrive)**: Moverse exactamente 2 celdas en línea recta (saltando por encima de la celda intermedia, que podría ser un obstáculo). Toma 1 minuto, consume 4 unidades de batería.
 -  **Equipar/cambiar taladro**: Si está en una cápsula de equipamiento, cambia el taladro actual por el otro tipo (o equipa uno si está vacío). Toma 3 minutos, consume 1 unidad de batería.
 - **Perforar y recolectar**: Si está en una celda con una muestra, tiene el taladro correcto equipado y tiene espacio disponible en la bodega de carga. Toma 2 minutos, consume 3 unidades de batería.
-- **Entregar carga**: Si está en el punto de extracción, vacía todas las muestras de la bodega de carga. Toma 1 minuto por muestra entregada, consume 0 unidades de batería.
+- **Entregar carga**: Si está en el punto de extracción, vacía todas las muestras de la bodega de carga. Toma 1 minuto por muestra entregada, consume 1 unidad de batería.
 - **Desplegar paneles solares**: El rover se detiene para recargar. Toma 4 minutos, restaura 10 unidades de batería (hasta el límite máximo de 20). Restricción: No se puede realizar esta acción en las "zonas de sombra" (coordenadas específicas provistas en el mapa).
 
 
