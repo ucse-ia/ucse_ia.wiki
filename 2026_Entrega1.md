@@ -1,6 +1,6 @@
 # Ares-1 Mars Rover
 
-![image](https://github.com/user-attachments/assets/6a92a4ee-1869-47d1-832c-c864f4faca69)
+![image](https://github.com/user-attachments/assets/6e301d94-6372-4213-a8aa-fe2db8c3c54a)
 
 Se desea programar el sistema de navegación para el explorador Ares-1 en Marte. 
 El rover aterriza en una grilla que representa la superficie marciana. 
