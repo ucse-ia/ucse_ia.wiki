@@ -4,22 +4,21 @@
 
 Se desea programar el sistema de navegación para el explorador Ares-1 en Marte. 
 El rover aterriza en una grilla que representa la superficie marciana. 
-Su objetivo es juntar todas las muestras de rocas y entregarlas en el Punto de Extracción en el menor tiempo posible.
+Su objetivo es juntar todas las muestras de rocas y dejar pequeñas "cápsulas" de muestras en el suelo, que luego serán recogidas por una futura misión.
 
 Pero existen algunas restricciones:
 
-- **Requisitos de herramientas**: Existen dos tipos de muestras de rocas. Las rocas Ígneas requieren un taladro térmico, mientras que las rocas Sedimentarias requieren un taladro de percusión (nunca hay dos tipos de piedra diferentes en el mismo lugar).
-- **Límite de herramientas**: El rover solo puede llevar un taladro a la vez. Comienza la misión sin ninguna herramienta. Para equipar o cambiar un taladro, debe visitar una "cápsula de equipamiento" designada en el mapa.
-- **Capacidad de carga**: El rover puede llevar un máximo de 2 muestras al mismo tiempo. Para recolectar más, primero debe vaciar su carga actual en el punto de extracción.
+- **Requisitos de herramientas**: Existen dos tipos de muestras de rocas. Las rocas Ígneas requieren un taladro térmico, mientras que las rocas Sedimentarias requieren un taladro de percusión (nunca hay dos tipos de piedra diferentes en el mismo lugar). Y el rover solo puede tener activo un taladro a la vez, cambiar de taladro es una acción que cuesta tiempo y consume batería.
+- **Capacidad de carga**: El rover puede llevar un máximo de 2 muestras al mismo tiempo. Para recolectar más, primero debe vaciar su carga actual depositando las cápsulas de muestras en el suelo (en cualquier parte del mapa).
 - **Batería limitada**: El rover tiene batería limitada, si en algún momento se queda sin batería se perdería para siempre. Por ello, su batería nunca debe llegar a 0.
 
 Para cumplir con su objetivo, el rover puede ejecutar las siguientes acciones:
 
 - **Moverse**: A cualquier celda adyacente (arriba, abajo, izquierda, derecha). Toma 1 minuto, consume 1 unidad de batería.
 - **Sobremarcha (Overdrive)**: Moverse exactamente 2 celdas en línea recta (saltando por encima de la celda intermedia, que podría ser un obstáculo). Toma 1 minuto, consume 4 unidades de batería.
--  **Equipar/cambiar taladro**: Si está en una cápsula de equipamiento, cambia el taladro actual por el otro tipo (o equipa uno si está vacío). Toma 3 minutos, consume 1 unidad de batería.
+-  **Equipar taladro**: Cambia el taladro activo por el otro tipo (o equipa uno si todavía no tiene un taladro activo). Toma 3 minutos, consume 1 unidad de batería.
 - **Perforar y recolectar**: Si está en una celda con una muestra, tiene el taladro correcto equipado y tiene espacio disponible en la bodega de carga. Toma 2 minutos, consume 3 unidades de batería.
-- **Entregar carga**: Si está en el punto de extracción, vacía todas las muestras de la bodega de carga. Toma 1 minuto por muestra entregada, consume 1 unidad de batería.
+- **Depositar cápsula con muestras**: Si tiene carga, vacía todas las muestras de la bodega de carga y las deja en una cápsula en el piso. Toma 1 minuto por muestra entregada, consume 1 unidad de batería.
 - **Desplegar paneles solares**: El rover se detiene para recargar. Toma 4 minutos, restaura 10 unidades de batería (hasta el límite máximo de 20). Restricción: No se puede realizar esta acción en las "zonas de sombra" (coordenadas específicas provistas en el mapa).
 
 
@@ -32,11 +31,9 @@ La implementación consistirá en tener una función `planear_rover` que recibir
 acciones = planear_rover(
     rover_inicio=(0, 0),
     bateria_inicial=20,
-    capsulas_equipo=[(2, 2), (8, 8)],  # puede haber más de una cápsula de equipamiento
     zonas_sombra=[(0, 1), (0, 2)],
     muestras_igneas=[(3, 3), (7, 1)],
     muestras_sedimentarias=[(1, 4), (5, 5)],
-    punto_extraccion=(5, 0),
 )
 ```
 
@@ -51,7 +48,7 @@ Los tipos de acciones son los siguientes:
 - `"sobremarcha"`: para estas acciones, el segundo elemento de la tupla debe ser las coordenadas hacia donde se mueve el rover. Por ejemplo: `("sobremarcha", (2, 5))`.
 - `"equipar"`: equipar un tipo de taladro. El segundo elemento de la tupla es el tipo de taladro a equipar, que puede ser `"termico"` o `"percusión"`. Ejemplo: `("equipar", "termico")`.
 - `"recolectar"`: recolectar una muestra. El segundo elemento de la tupla es el tipo de muestra a recolectar, que puede ser `"ignea"` o `"sedimentaria"`. Ejemplo: `("recolectar", "ignea")`.
-- `"entregar"`: entregar la carga en el punto de extracción. No requiere un segundo elemento, por lo que se debe dejar como `None`. Ejemplo: `("entregar", None)`.
+- `"depositar"`: deposita la carga en piso, vaciando la bahía de carga. No requiere un segundo elemento, por lo que se debe dejar como `None`. Ejemplo: `("entregar", None)`.
 - `"recargar"`: desplegar paneles solares para recargar la batería. No requiere un segundo elemento, por lo que se debe dejar como `None`. Ejemplo: `("recargar", None)`.
 
 Por ejemplo, un resultado (incompleto, ilustrativo) podría ser el siguiente:
@@ -68,6 +65,9 @@ print(acciones)
     ("moverse", (3, 2)),
     ("moverse", (3, 3)),
     ("recolectar", "ignea"),
+    ("moverse", (3, 4)),
+    ("recolectar", "ignea"),
+    ("depositar", None),
     ...  # y así hasta resolver todo el problema
 ]
 ```
