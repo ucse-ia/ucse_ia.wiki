@@ -4,7 +4,7 @@
 
 Se desea programar el sistema de navegación para el explorador Ares-1 en Marte. 
 El rover aterriza en una grilla que representa la superficie marciana. 
-Su objetivo es juntar todas las muestras de rocas y dejar pequeñas "cápsulas" de muestras en el suelo, que luego serán recogidas por una futura misión.
+Su objetivo es juntar todas las muestras de rocas en el menor tiempo posible y dejar pequeñas "cápsulas" de muestras en el suelo, que luego serán recogidas por una futura misión.
 
 Pero existen algunas restricciones:
 
@@ -15,10 +15,11 @@ Pero existen algunas restricciones:
 Para cumplir con su objetivo, el rover puede ejecutar las siguientes acciones:
 
 - **Moverse**: A cualquier celda adyacente (arriba, abajo, izquierda, derecha). Toma 1 minuto, consume 1 unidad de batería.
-- **Sobremarcha (Overdrive)**: Moverse exactamente 2 celdas en línea recta (saltando por encima de la celda intermedia, que podría ser un obstáculo). Toma 1 minuto, consume 4 unidades de batería.
+- **Sobremarcha (Overdrive)**: Moverse exactamente 2 celdas en línea recta (saltando por encima de la celda intermedia). Toma 1 minuto, consume 4 unidades de batería.
 -  **Equipar taladro**: Cambia el taladro activo por el otro tipo (o equipa uno si todavía no tiene un taladro activo). Toma 3 minutos, consume 1 unidad de batería.
 - **Perforar y recolectar**: Si está en una celda con una muestra, tiene el taladro correcto equipado y tiene espacio disponible en la bodega de carga. Toma 2 minutos, consume 3 unidades de batería.
-- **Depositar cápsula con muestras**: Si tiene carga, vacía todas las muestras de la bodega de carga y las deja en una cápsula en el piso. Toma 1 minuto por muestra entregada, consume 1 unidad de batería.
+- **Depositar cápsula con muestras**: Si tiene carga, vacía todas las muestras de la bodega de carga y las deja en una cápsula en el piso. Toma 1 minuto por muestra entregada, consume 1 unidad de batería. Para armar una cápsula es necesario que el rover tenga 2 muestras cargadas, a menos que sea la última existente.
+
 - **Desplegar paneles solares**: El rover se detiene para recargar. Toma 4 minutos, restaura 10 unidades de batería (hasta el límite máximo de 20). Restricción: No se puede realizar esta acción en las "zonas de sombra" (coordenadas específicas provistas en el mapa).
 
 
@@ -40,7 +41,7 @@ acciones = planear_rover(
 Los valores de los parámetros pueden cambiar, y vamos a probar con diferentes escenarios posibles de distintos niveles de complejidad.
 
 El resultado deberá ser una lista de las acciones a realizar.
-Cada acción debe ser un tupla con el siguiente formato: `(str_tipo_accion, parametro_opcional)`.
+Cada acción debe ser una tupla con el siguiente formato: `(str_tipo_accion, parametro_opcional)`.
 
 Los tipos de acciones son los siguientes:
 
@@ -89,12 +90,12 @@ Ejercicios:
 Formato de entrega:
 ===================
 
-Se debe informar por mail al grupo de la materia: el número de grupo, los integrantes del mismo, y la url del repositorio git donde realizarán la entrega.
+Se debe informar al grupo de Google de la materia: el número de grupo, los integrantes del mismo, y la url del repositorio git donde realizarán la entrega. Si el repositorio es privado, además deben darnos acceso a nuestros usuarios: fisadev, mfferrero, arielrossanigo, federicofrancesconi.
 Se va a utilizar **un mismo repositorio para todas las entregas**, por lo que el nombre del repo debería ser algo representativo del grupo (ej: "grupo1", "grupo_apellido1_apellido2", etc), y **NO** algo como "entrega_1" (porque en el mismo repo estarán todas las entregas). 
 
 La resolución del ejercicio debe realizarse en un archivo llamado `entrega1.py`, que debe ser subido a la **raíz** del repositorio git del grupo (no dentro de ningún subdirectorio).
 
-El módulo debe tener la función llamada pedida por la consigna, que reciba los parámetros mostrados anteriormente, y devuelva el resultado esperado en el formato explicado anteriormente.
+El módulo debe tener la función pedida por la consigna, que reciba los parámetros mostrados anteriormente, y devuelva el resultado esperado en el formato explicado anteriormente.
 
 Al importar el módulo, **no** se debe ejecutar sola ninguna búsqueda que demore.
 Solo se deben ejecutar búsquedas cuando se llama a la función pedida.
