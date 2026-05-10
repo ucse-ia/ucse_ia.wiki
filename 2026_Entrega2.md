@@ -116,7 +116,12 @@ Luego, analizar las diferencias entre la solución propia y la generada por IA e
 
 Todos los archivos deben estar en la **raíz del repositorio**.
 
-La solución debe pasar todos los **tests unitarios** provistos por la cátedra.
+La solución debe pasar todos los **tests unitarios** provistos por la cátedra. Una entrega que no pasa los tests, no se considera entregada.
+Para correr los tests, deben bajar el archivo `test_entrega2.py` del directorio `2026` en el repo de la cátedra ([este archivo](https://github.com/ucse-ia/ucse_ia/blob/master/2026/test_entrega2.py)), y ubicarlo en la raíz del repositorio del grupo.
+Correrlos con la misma metodología explicada en la entrega 1, asegurándose de que todas las pruebas pasen antes de presentar la entrega.
+
+Al importar el módulo, **no** se debe ejecutar sola ninguna búsqueda que demore.
+Solo se deben ejecutar búsquedas cuando se llama a la función pedida.
 
 ---
 
