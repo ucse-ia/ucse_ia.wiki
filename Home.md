@@ -11,9 +11,10 @@
 ## Primer cuatrimestre
 
 * [Instalación de las cosas necesarias para la práctica](InstalacionDependencias)
-* [Práctica con soluciones](practicas_Listado)
+* Ejercicios de práctica
+  * [Con soluciones](practicas_Listado)
+  * [Documento de Google (sin soluciones)](https://goo.gl/Icfoqp)
 * [Presentaciones](listado_presentaciones)
-* [Documento de Google con ejercicios (sin soluciones)](https://goo.gl/Icfoqp)
 * [Videos 2021](Videos_2021)
 
 ## Segundo cuatrimestre
