@@ -1,6 +1,3 @@
-Links de material extra
-=======================
-
 -   Tutorial de uso de mercurial: [HG Init](http://hginit.com)
 -   Tutorial de uso de git: [Try
     Git](https://try.github.io/levels/1/challenges/1)
