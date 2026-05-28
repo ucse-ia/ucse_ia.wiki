@@ -32,7 +32,7 @@
 * [Entregas 2023](2023_Entregas)
 * [Entregas 2022](2022_Entregas)
 * [Entregas 2021](2021_Entregas)
-* [2020](Curso2020)
+* [Entregas 2020](2020_Entregas)
 * [2019](Curso2019)
 * [2017](Curso2017)
 * [2016](2016_Curso2016)
