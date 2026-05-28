@@ -2,7 +2,7 @@
 
 * Grupo de discusión (para consultas, debates, etc.):
 [ucse-ia](https://groups.google.com/group/ucse-ia)
-* [Material extra](MaterialExtra)
+* [Material extra](Material_Extra)
 * [Regularidad y promoción](https://github.com/ucse-ia/ucse_ia/wiki/Regularidad-y-promoci%C3%B3n)
 * [Examen final](https://github.com/ucse-ia/ucse_ia/wiki/Examen-final)
 * [Examen libre](https://github.com/ucse-ia/ucse_ia/wiki/Examen-libre)
