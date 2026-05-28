@@ -2,7 +2,7 @@
 
 * Grupo de discusión (para consultas, debates, etc.):
 [ucse-ia](https://groups.google.com/group/ucse-ia)
-* [Material extra](Material_Extra)
+* [Material extra](Material Extra)
 * [Regularidad y promoción](https://github.com/ucse-ia/ucse_ia/wiki/Regularidad-y-promoci%C3%B3n)
 * [Examen final](https://github.com/ucse-ia/ucse_ia/wiki/Examen-final)
 * [Examen libre](https://github.com/ucse-ia/ucse_ia/wiki/Examen-libre)
@@ -10,9 +10,9 @@
 
 ## Primer cuatrimestre
 
-* [Instalación de las cosas necesarias para la práctica](InstalacionDependencias)
+* [Instalación de las cosas necesarias para la práctica](Instalación Dependencias)
 * Ejercicios de práctica
-  * [Con soluciones](practicas_Listado)
+  * [Con soluciones](Listado prácticas)
   * [Documento de Google (sin soluciones)](https://goo.gl/Icfoqp)
 * [Presentaciones](Presentaciones)
 * [Videos 2021](Videos_2021)
