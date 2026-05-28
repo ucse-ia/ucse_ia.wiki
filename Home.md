@@ -14,7 +14,7 @@
 * Ejercicios de práctica
   * [Con soluciones](practicas_Listado)
   * [Documento de Google (sin soluciones)](https://goo.gl/Icfoqp)
-* [Presentaciones](listado_presentaciones)
+* [Presentaciones](Presentaciones)
 * [Videos 2021](Videos_2021)
 
 ## Segundo cuatrimestre
