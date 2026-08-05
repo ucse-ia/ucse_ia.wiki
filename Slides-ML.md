@@ -1,10 +1,9 @@
 # Slides:
  * [Intro](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro.ipynb)
  * [Exploratory data analysis](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/EDA.ipynb)
- * [Intro Modelos](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro-general-modelos.ipynb)
+ * [Intro Modelos y Supervisado](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro-modelos-y-supervisado.ipynb)
  * [Metrics](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/metrics.ipynb)
  * [Preprocessing](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/preprocessing.ipynb)
- * [Supervised Learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/supervised_learning.ipynb)
  * [Linear Regression - Gradient Descent](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/linear_regression.ipynb)
  * [Logistic Regression](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/logistic_regression.ipynb)
  * [K Nearest Neighbors](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/k_nn.ipynb)
