@@ -4,6 +4,7 @@
  * [Intro Modelos y Supervisado](http://github.com/ucseml-team/machine-learning-course/blob/master/intro-modelos-y-supervisado.ipynb)
  * [Metrics](http://github.com/ucseml-team/machine-learning-course/blob/master/metrics.ipynb)
  * [Data Processing](https://github.com/ucseml-team/machine-learning-course/blob/master/data_processing.ipynb)
+ * [Lineal - Logistic - Knn](https://github.com/ucseml-team/machine-learning-course/blob/master/lineal_logistica_knn.ipynb)
  * [Linear Regression - Gradient Descent](http://github.com/ucseml-team/machine-learning-course/blob/master/linear_regression.ipynb)
  * [Logistic Regression](http://github.com/ucseml-team/machine-learning-course/blob/master/logistic_regression.ipynb)
  * [K Nearest Neighbors](http://github.com/ucseml-team/machine-learning-course/blob/master/k_nn.ipynb)
