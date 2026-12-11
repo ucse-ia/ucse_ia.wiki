@@ -12,6 +12,7 @@
  * [Ensembles](http://github.com/ucseml-team/machine-learning-course/blob/master/ensembles.ipynb)
  * [Dimensionality reduction](https://github.com/ucseml-team/machine-learning-course/blob/master/dimensionality_reduction.ipynb) 
  * [Neural Networks](http://github.com/ucseml-team/machine-learning-course/blob/master/neural_networks.ipynb)
+ * [Neural Networks parte 2](http://github.com/ucseml-team/machine-learning-course/blob/master/neural_networks_second_part_v2.ipynb)
  * [Computer Vision](http://github.com/ucseml-team/machine-learning-course/blob/master/computer_vision.ipynb)
  * [Recommender Systems](http://github.com/ucseml-team/machine-learning-course/blob/master/recommender_systems.ipynb)
  * [Natural Language Processing](http://github.com/ucseml-team/machine-learning-course/blob/master/natural_language_processing.ipynb)
