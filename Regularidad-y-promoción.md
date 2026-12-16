@@ -1,5 +1,3 @@
-# Instancias de evaluación
-
 Un parcial por cada cuatrimestre, con un único recuperatorio al final para ambos. Los parciales incluyen preguntas de teoría y práctica.
 
 Un trabajo práctico grupal por cuatrimestre.
