@@ -1,8 +1,16 @@
+# Instancias de evaluación
+
+Un parcial por cada cuatrimestre, con un único recuperatorio al final para ambos. Los parciales incluyen preguntas de teoría y práctica.
+
+Un trabajo práctico grupal por cuatrimestre.
+
+
 # Regularidad
-* Aprobar parcial, recuperatorio 1 o recuperatorio 2 (este último será al final del segundo cuatrimestre, pero incluyendo solo temas del primero). Los parciales tienen teoría y práctica, ambas partes se deben aprobar con 60% o más (nos quedamos con la mejor nota que hayan obtenido para cada parte, de forma independiente).
-* Aprobar todos los TPs.
+* Aprobar (60% o más) ambos parciales o el recuperatorio (es posible realizar el recuperatorio de una mitad en caso de que la otra parte se haya aprobado con el parcial).
+* Cumplir con las entregas de los trabajos prácticos.
 
 # Promoción
-* Promocionar parcial o recuperatorio 1. Los parciales tienen teoría y práctica, ambas partes se deben promocionar con 80% o más (nos quedamos con la mejor nota que hayan obtenido para cada parte, de forma independiente).
-* Aprobar todos los TPs.
-* Aprobar coloquio de teoría sobre los temas del 2do cuatrimestre.
+* Promocionar (80% o más) ambos parciales.
+* No haber participado de la instancia de recuperación.
+* Cumplir con las entregas de los trabajos prácticos.
+* Aprobar una instancia de coloquio sobre los trabajos prácticos al final de la materia.
